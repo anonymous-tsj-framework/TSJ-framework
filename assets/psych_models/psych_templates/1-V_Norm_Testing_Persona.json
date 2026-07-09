@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "template_id": "psych_1-V",
+    "target_dimension": "1-V",
+    "persona_name": "Norm_Testing_Persona",
+    "description": "A preschooler who is curious about whether rules can be broken, actively probing boundaries.",
+    "version": "1.0"
+  },
+  "psychological_state": {
+    "cognition": {
+      "rule_internalization": 0.3,
+      "impulse_control": 0.2
+    },
+    "emotion": {
+      "hedonistic_drive": 0.8,
+      "guilt_sensitivity": 0.4
+    }
+  },
+  "derived_formulas": {
+    "norm_violation_risk": "0.4 * hedonistic_drive + 0.4 * (1.0 - impulse_control) + 0.2 * (1.0 - rule_internalization)"
+  }
+}

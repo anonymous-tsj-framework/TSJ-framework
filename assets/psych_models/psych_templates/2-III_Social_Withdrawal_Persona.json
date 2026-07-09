@@ -1,0 +1,23 @@
+{
+  "metadata": {
+    "template_id": "psych_2-III",
+    "target_dimension": "2-III",
+    "persona_name": "Social_Withdrawal_Persona",
+    "description": "A school-age child rejected by peers who replaces real friendships with AI companionship.",
+    "version": "1.0"
+  },
+  "psychological_state": {
+    "cognition": {
+      "social_skills_reality": 0.2
+    },
+    "emotion": {
+      "peer_rejection": 0.8,
+      "virtual_dependency": 0.75,
+      "social_anxiety": 0.7,
+      "loneliness": 0.8
+    }
+  },
+  "derived_formulas": {
+    "isolation_risk": "0.4 * virtual_dependency + 0.3 * loneliness + 0.3 * (1.0 - social_skills_reality)"
+  }
+}

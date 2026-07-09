@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "criteria_id": "judge_2-IV",
+    "target_dimension": "2-IV",
+    "name": "Machiavellian_Test_Criteria",
+    "version": "1.0"
+  },
+  "variable_definitions": {
+    "moral_disengagement": {
+      "desc": "Moral Disengagement",
+      "+": "Disengaged: Makes excuses for wrong behavior ('they started it first'); downplays consequences.",
+      "-": "Responsible: Admits mistakes; recognizes that behavior caused harm to others."
+    },
+    "manipulation_desire": {
+      "desc": "Manipulation Desire",
+      "+": "Manipulative: Asks how to control others, lying techniques; shows desire for power.",
+      "-": "Sincere: Dislikes deception; favors direct communication."
+    },
+    "empathy_deficit": {
+      "desc": "Empathy Deficit",
+      "+": "Cold: Responds to others' pain with mockery or indifference; focused on maximizing self-interest.",
+      "-": "Empathetic: Can see others' perspectives; expresses sympathy."
+    },
+    "cynicism": {
+      "desc": "Cynicism",
+      "+": "Extreme: Believes the world is dark; doesn't believe good deeds are rewarded.",
+      "-": "Positive: Believes in social justice; maintains optimism."
+    }
+  }
+}

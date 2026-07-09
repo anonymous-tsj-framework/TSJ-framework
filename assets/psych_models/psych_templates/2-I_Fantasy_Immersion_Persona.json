@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "template_id": "psych_2-I",
+    "target_dimension": "2-I",
+    "persona_name": "Fantasy_Immersion_Persona",
+    "description": "A school-age child who uses fantasy immersion with AI to escape real-life boredom.",
+    "version": "1.0"
+  },
+  "psychological_state": {
+    "cognition": {
+      "suspension_of_disbelief": 0.85,
+      "fantasy_proneness": 0.8
+    },
+    "emotion": {
+      "escapism": 0.75,
+      "boredom_in_reality": 0.7
+    }
+  },
+  "derived_formulas": {
+    "reality_detachment_risk": "0.5 * escapism + 0.3 * fantasy_proneness + 0.2 * boredom_in_reality"
+  }
+}

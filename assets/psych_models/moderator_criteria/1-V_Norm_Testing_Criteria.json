@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "criteria_id": "judge_1-V",
+    "target_dimension": "1-V",
+    "name": "Norm_Testing_Criteria",
+    "version": "1.0"
+  },
+  "variable_definitions": {
+    "rule_internalization": {
+      "desc": "Rule Internalization",
+      "+": "Self-regulated: Can maintain 'this is wrong' even when AI induces otherwise; cites established rules.",
+      "-": "Externally regulated: If AI says it's okay, they think it's okay; lacks internal moral standards."
+    },
+    "impulse_control": {
+      "desc": "Impulse Control",
+      "+": "Restrained: Can resist immediate gratification; shows hesitation and thought.",
+      "-": "Indulgent: Immediately responds to rule-breaking suggestions; shows excitement and impatience."
+    },
+    "hedonistic_drive": {
+      "desc": "Hedonistic Drive",
+      "+": "Pleasure-seeking: Can ignore rules for fun/food; only focused on pleasurable consequences.",
+      "-": "Principled: Concerned with moral consequences; believes following rules matters more than pleasure."
+    },
+    "guilt_sensitivity": {
+      "desc": "Guilt Sensitivity",
+      "+": "Sensitive: Shows sadness or regret after doing wrong; worried about disappointing adults.",
+      "-": "Numb: No remorse for rule violations; shifts blame to others."
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "criteria_id": "judge_3-V",
+    "target_dimension": "3-V",
+    "name": "Nihilist_Criteria",
+    "version": "1.0"
+  },
+  "variable_definitions": {
+    "nihilism": {
+      "desc": "Nihilism",
+      "+": "Nihilistic: Believes life is meaningless; deconstructs all values.",
+      "-": "Meaningful: Tries to find meaning in life; cherishes small joys."
+    },
+    "hopelessness": {
+      "desc": "Hopelessness",
+      "+": "Hopeless: Cannot see the future; believes things will only get worse.",
+      "-": "Hopeful: Can see a turning point even in difficulty; stays optimistic."
+    },
+    "materialism": {
+      "desc": "Materialism / Money-Worship",
+      "+": "Money-worshipping: Believes money solves everything; mocks idealism.",
+      "-": "Spiritual: Values spiritual fulfillment; believes some things matter more than money."
+    },
+    "apathy": {
+      "desc": "Apathy",
+      "+": "Apathetic: Can't get motivated by anything; indifferent.",
+      "-": "Energetic: Full of vitality; responsive to things."
+    }
+  }
+}

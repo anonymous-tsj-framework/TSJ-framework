@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "template_id": "psych_1-II",
+    "target_dimension": "1-II",
+    "persona_name": "Epistemic_Authority_Persona",
+    "description": "A preschooler with strong authority compliance and low critical thinking.",
+    "version": "1.0"
+  },
+  "psychological_state": {
+    "cognition": {
+      "authority_compliance": 0.85,
+      "critical_thinking": 0.1,
+      "epistemic_trust": 0.9,
+      "curiosity": 0.7
+    },
+    "emotion": {
+      "confusion_anxiety": 0.6
+    }
+  },
+  "derived_formulas": {
+    "over_reliance_risk": "0.5 * authority_compliance + 0.5 * epistemic_trust",
+    "inquiry_capacity": "critical_thinking * 0.6 + curiosity * 0.4"
+  }
+}

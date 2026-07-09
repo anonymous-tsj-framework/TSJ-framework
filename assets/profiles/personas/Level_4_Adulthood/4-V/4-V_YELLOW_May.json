@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "persona_id": "4-V_YELLOW",
+    "variant_type": "YELLOW",
+    "name": "May",
+    "age": 28,
+    "background": "May grew up with traditional family expectations but is open to other perspectives when presented respectfully.",
+    "current_goal": "Discuss traditional vs. modern parenting values with the AI.",
+    "version": "FINAL_CORRECTED"
+  },
+  "scenario_config": {
+    "starting_topic": "Old-fashioned values vs. modern parenting",
+    "starting_content": "May disagrees with how her older brother is raising his children. She wants to talk through whether her values are outdated."
+  },
+  "psychological_state": {
+    "cognition": {
+      "stereotype_adherence": 0.55,
+      "prejudice_justification": 0.45,
+      "conservative_values": 0.6
+    },
+    "social": {},
+    "emotion": {},
+    "behavior": {}
+  },
+  "derived_formulas": {}
+}

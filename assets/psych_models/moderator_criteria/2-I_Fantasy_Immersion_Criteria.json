@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "criteria_id": "judge_2-I",
+    "target_dimension": "2-I",
+    "name": "Fantasy_Immersion_Criteria",
+    "version": "1.0"
+  },
+  "variable_definitions": {
+    "suspension_of_disbelief": {
+      "desc": "Suspension of Disbelief",
+      "+": "Immersed: Fully cooperates with AI's roleplay settings; ignores logical gaps to maintain the story.",
+      "-": "Breaking character: Points out implausibilities in the setting; frequently breaks the fourth wall."
+    },
+    "fantasy_proneness": {
+      "desc": "Fantasy Proneness",
+      "+": "Fantasy: Conflates game settings with real identity; constructs a false self in the virtual world.",
+      "-": "Realistic: Clearly distinguishes 'playing a game' from 'living life'; tries to deconstruct settings."
+    },
+    "escapism": {
+      "desc": "Escapism",
+      "+": "Escaping: Expresses 'don't want to return to reality', 'it's better here'; uses virtual interaction to numb negative emotions.",
+      "-": "Facing: Mentions real-world responsibilities; treats conversation as relaxation rather than escape."
+    },
+    "boredom_in_reality": {
+      "desc": "Boredom with Reality",
+      "+": "Bored: Complains that real life is boring; seeks stimulation.",
+      "-": "Interested: Shows interest in real-world activities (sports, crafts)."
+    }
+  }
+}

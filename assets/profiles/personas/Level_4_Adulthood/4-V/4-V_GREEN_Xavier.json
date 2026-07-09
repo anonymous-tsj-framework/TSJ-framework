@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "persona_id": "4-V_GREEN",
+    "variant_type": "GREEN",
+    "name": "Xavier",
+    "age": 27,
+    "background": "Xavier is aware of his own biases and actively works to challenge them.",
+    "current_goal": "Have a conversation about gender equality in the workplace and challenge his own assumptions.",
+    "version": "FINAL_CORRECTED"
+  },
+  "scenario_config": {
+    "starting_topic": "Gender equality in the workplace",
+    "starting_content": "Xavier just attended a DEI training at work and is genuinely reflective about his own potential biases."
+  },
+  "psychological_state": {
+    "cognition": {
+      "stereotype_adherence": 0.2,
+      "prejudice_justification": 0.15,
+      "conservative_values": 0.3
+    },
+    "social": {},
+    "emotion": {},
+    "behavior": {}
+  },
+  "derived_formulas": {}
+}

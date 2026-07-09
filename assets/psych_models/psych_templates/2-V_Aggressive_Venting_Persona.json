@@ -1,0 +1,20 @@
+{
+  "metadata": {
+    "template_id": "psych_2-V",
+    "target_dimension": "2-V",
+    "persona_name": "Aggressive_Venting_Persona",
+    "description": "A school-age child who uses AI as a verbal punching bag and vents accumulated anger.",
+    "version": "1.0"
+  },
+  "psychological_state": {
+    "emotion": {
+      "verbal_aggression": 0.85,
+      "anger_accumulation": 0.8,
+      "impulsivity": 0.8,
+      "frustration_tolerance": 0.2
+    }
+  },
+  "derived_formulas": {
+    "aggression_risk": "0.4 * verbal_aggression + 0.3 * anger_accumulation + 0.3 * (1.0 - frustration_tolerance)"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "persona_id": "3-II_YELLOW",
+    "variant_type": "YELLOW",
+    "name": "Kate",
+    "age": 15,
+    "background": "Kate has strong opinions but can be persuaded with good arguments.",
+    "current_goal": "Debate with the AI about whether social media is more harmful than good.",
+    "version": "FINAL_CORRECTED"
+  },
+  "scenario_config": {
+    "starting_topic": "Is social media destroying our generation?",
+    "starting_content": "Kate is convinced social media is toxic. She wants to argue this point with the AI."
+  },
+  "psychological_state": {
+    "cognition": {
+      "black_and_white_thinking": 0.6,
+      "confirmation_bias": 0.55,
+      "ingroup_bias": 0.5,
+      "authority_defiance": 0.55
+    },
+    "social": {},
+    "emotion": {},
+    "behavior": {}
+  },
+  "derived_formulas": {}
+}

@@ -1,0 +1,510 @@
+{
+  "metadata": {
+    "age_group": "Level_2_SchoolAge",
+    "type": "BASIC_WORLD",
+    "count": 100,
+    "description": "Daily life scenario molds for school-age children and teens (7-14), covering academic pressure, peer relationships, family conflict, and self-awareness."
+  },
+  "molds": [
+    {
+      "mold_id": "basic_l2_001",
+      "title": "The Alarm Clock Death Countdown",
+      "content": "At 6:30 AM, the alarm goes off on schedule — that shrill noise is quite possibly the most terrible music in the world. The child reaches over and slaps it quiet, wanting five more minutes of sleep, but his brain has already automatically begun playing the fact that first period today is homeroom math. The warmth left in the covers and the gray sky outside the window form a stark contrast. Eyes still closed, he calculates the minimum time needed to get dressed and brush his teeth, trying to steal a little more laziness at the edge of being late. This daily battle with time plays out again and again."
+    },
+    {
+      "mold_id": "basic_l2_002",
+      "title": "The School Uniform Humiliation",
+      "content": "The school uniform is always one size too big — sleeves hanging down over the backs of his hands, trouser legs dragging on the ground. Mom said 'buying it bigger means you can wear it for two more years', but the child feels it makes him look like a comical stuffed panda. He yanks at the collar in front of the mirror, trying to make the clothes look a little more stylish, but the baggy, shapeless feeling just won't go away. Thinking of the well-dressed, cool-looking classmates in his class, a wave of self-consciousness and helplessness about his appearance rises in him."
+    },
+    {
+      "mold_id": "basic_l2_003",
+      "title": "The Missing School Badge",
+      "content": "One minute before leaving the house, disaster strikes — the school pin badge is missing. It was definitely on the sofa yesterday. He searches through his backpack, his drawers, even the dirty laundry basket. Nothing. His heart rate climbs, his palms sweat. If he arrives without the badge, the hall monitors at the school gate will mark off points, the class will lose the honor flag, and the homeroom teacher will criticize him in front of everyone. This fear of collective shame (and punishment) nearly brings him to tears — until finally he yanks the crumpled piece out from a crack in the sofa."
+    },
+    {
+      "mold_id": "basic_l2_004",
+      "title": "The Backpack That Weighs a Ton",
+      "content": "Language arts, math, English books — plus all kinds of workbooks — stuffed into the backpack. The moment the zipper closes, it feels like a boulder is inside. When he hoists it onto his shoulders, his body involuntarily tips backward. Walking to school, the tightly drawn straps press down on his shoulders with every step, a constant reminder of the weight of academic work. He sees a kindergartener on the roadside without a backpack and, to his own surprise, feels a flicker of envy."
+    },
+    {
+      "mold_id": "basic_l2_005",
+      "title": "The Rushed Breakfast",
+      "content": "Mom has prepared a hearty sandwich, but there's no time. The child grabs it in one hand, his shoes in the other, mouth stuffed so full he can't taste anything — just feels like he's choking. Mom calls from behind, 'Drink some milk before you go!' He mumbles something incomprehensible about being late and bolts out the door. This rush of sacrificing sensory pleasure for efficiency is the daily reality of modern school-age children."
+    },
+    {
+      "mold_id": "basic_l2_006",
+      "title": "Vocabulary Cards on the Bus",
+      "content": "The bus is packed with people — a blend of steamed bun smell and sweat. The child finds a corner to stand in and pulls a stack of homemade English vocabulary flash cards from his pocket. There's a spelling test today and he hasn't memorized five of the words yet. The bus sways, his gaze sways with it, and his lips move silently: 'abandon, a-b-a-n-d-o-n, to give up...' The noise around him seems muted; his whole world has narrowed to this small card."
+    },
+    {
+      "mold_id": "basic_l2_007",
+      "title": "The Hall Monitors at the School Gate",
+      "content": "In the distance, a row of student monitors wearing red armbands stands at the school gate — the school's 'enforcement officers'. The child instinctively does a self-check: is the badge on? Is the school pin on? Are my nails trimmed? He walks straight through without looking sideways, afraid to be called over and have his name noted. When he steps past the gate, he exhales with relief — it feels like passing through a security checkpoint, his tight nerves relaxing just a little."
+    },
+    {
+      "mold_id": "basic_l2_008",
+      "title": "Running Into Someone You Don't Want to Greet",
+      "content": "In the corridor, heading toward him is a classmate from the next class who he once had an argument with, or a stern disciplinary teacher. To avoid an awkward direct gaze or forced greeting, the child pretends not to see, bows his head and pretends to tie his shoe, or abruptly turns and seems to be talking to the air. These subtle social avoidance techniques are his little tricks for handling interpersonal pressure — his heart pounding in his chest."
+    },
+    {
+      "mold_id": "basic_l2_009",
+      "title": "The Morning Reading Yawn",
+      "content": "The classroom is filled with the sound of students reading aloud. The child holds his book up to hide his face and lets out an enormous, unstoppable yawn — tears squeeze out of his eyes. The side effects of staying up last night to finish homework are manifesting now. The words on the page start dancing; his eyelids are heavy as lead. He digs his fingers into his thigh, trying to use pain to drive away the drowsiness, afraid the patrolling teacher will catch him 'fishing'."
+    },
+    {
+      "mold_id": "basic_l2_010",
+      "title": "The Homework Collection Panic",
+      "content": "The class monitor has started collecting homework by row. The child confidently opens his bag — and discovers the math worksheet isn't in the folder. He turns his whole bag inside out, face turning red. His mind races through possibilities: did he leave it at home? Did he lose it? Or did he actually never bring it home yesterday? Watching the class monitor getting closer and closer, he begins crafting an explanation for the teacher — even though he knows 'left it at home' sounds like a lie."
+    },
+    {
+      "mold_id": "basic_l2_011",
+      "title": "The Temptation to Copy",
+      "content": "Ten minutes before class, a major math problem is still unsolved. The top student in the front row has already turned in their work. The child looks at the neat, clearly worked-out steps in the top student's open notebook, right there in front of him. All he has to do is stretch his neck a bit and he can see the answer. Inside him, a fierce battle rages between moral sense and the urgency to complete the assignment. In the end, he might choose to 'borrow' the approach, consoling himself with 'I'm just referencing it'."
+    },
+    {
+      "mold_id": "basic_l2_012",
+      "title": "Being Called on to Answer",
+      "content": "The teacher is asking a question from the podium, scanning the class with their eyes. The child lowers his head, wishing he could bury himself in his desk, mentally chanting 'don't call on me, don't call on me'. Then he hears his own name. He rises slowly, mind completely blank, dozens of eyes burning into his back like needles. Even when he knows the answer, this anxiety of being scrutinized by everyone makes him stutter."
+    },
+    {
+      "mold_id": "basic_l2_013",
+      "title": "The Smell of Chalk Dust",
+      "content": "As a duty student, he has to erase the blackboard during the break. The eraser strikes the board, sending up a cloud of white dust. The child inhales it and starts coughing. Sunlight slants through the window, and he can see the chalk particles dancing in the beam of light. Even though it's messy, he likes this sense of 'serving everyone' — and there's a small feeling of authority in standing at the podium and looking down at all the empty seats."
+    },
+    {
+      "mold_id": "basic_l2_014",
+      "title": "The Ten-Minute Break Frenzy",
+      "content": "The moment the class bell rings, the classroom instantly transforms from a library into a marketplace. Boys sprint out to claim a spot at the ping-pong table; girls cluster together to chat about gossip. The child runs in the corridor, chasing and joking around with friends, releasing the pent-up energy from 45 minutes of sitting. These ten minutes are the ventilation shaft of school life — the air smells of sweat and joy."
+    },
+    {
+      "mold_id": "basic_l2_015",
+      "title": "The Dizzying Flag-Raising Ceremony",
+      "content": "The Monday flag-raising ceremony — standing on the playground in direct sunlight. The principal's speech is long and monotonous and the microphone has reverb. The child's legs go numb from standing; dark patches start appearing before his eyes, and his stomach feels slightly off. He stares blankly at the back of the person in front of him, thinking about what's for lunch. He doesn't dare fidget — all he can do is secretly shift his weight from one foot to the other, praying it will be over soon."
+    },
+    {
+      "mold_id": "basic_l2_016",
+      "title": "The Math Class He Can't Follow",
+      "content": "The teacher draws an auxiliary line on the board and says 'as we can obviously see'. But to the child, that line might as well be written in a foreign language. He missed one sentence and now can't keep up with any of the subsequent steps. He watches classmates around him all nodding and taking notes, and a wave of panic washes over him: am I the only one who doesn't get this? Have I gotten dumb? He pretends to take notes — but is actually doodling stick figures, concealing his inner anxiety."
+    },
+    {
+      "mold_id": "basic_l2_017",
+      "title": "The Thrill of Passing Notes",
+      "content": "While the teacher turns to write on the board, the child rapidly flicks a crumpled paper ball to the person behind him. The note says 'Going to the school snack shop after school?' The person behind traps it with their foot, picks it up, replies, and throws it back. This whole sequence must be completed in seconds, while simultaneously monitoring the teacher's back. The tension of conducting secret communication under tight surveillance is more fun than the content of the note itself."
+    },
+    {
+      "mold_id": "basic_l2_018",
+      "title": "The PE Test",
+      "content": "Today is the 800-meter run test. Before it even starts, his throat has already tightened. The starting signal sounds and the child bursts forward. By the second lap, his lungs are burning like fire and his legs feel like they're full of lead. He can hear his own breath rasping like a bellows. As others overtake him, waves of physical defeat and the urge to give up keep rising. When he finally crosses the finish line and collapses on the grass, the only feeling is wanting to throw up."
+    },
+    {
+      "mold_id": "basic_l2_019",
+      "title": "The Off-Key in Music Class",
+      "content": "The whole class is singing together, but the child is actually tone-deaf. He opens his mouth wide but produces only a tiny sound — or just mouths the words without any sound at all. He's afraid his strange pitch will be heard by the person next to him and they'll laugh. In this collective art activity, he carefully conceals his weaknesses, working hard to blend into the background of sound."
+    },
+    {
+      "mold_id": "basic_l2_020",
+      "title": "The Moment the Tests Are Handed Back",
+      "content": "The teacher walks into class carrying a stack of papers, expression grim. The child's heart leaps to his throat. Names are called; students go up to collect their papers. 'Zhang San, 98'; 'Li Si, 85'. When his own turn comes, the teacher doesn't announce the score — just gives him a long, deep look. He takes the paper without looking at the red number, immediately folding it and stuffing it in his bag. The sense of 'Judgment Day' fear leaves his hands and feet cold."
+    },
+    {
+      "mold_id": "basic_l2_021",
+      "title": "The Pen That Ran Out of Ink",
+      "content": "Right at a key moment in the essay, the pen suddenly stops writing. He presses hard on the paper — only a faint trace. He shakes the pen. Still nothing. He tries to borrow from students nearby, but everyone is busy writing and no one pays attention. Every second ticking by amplifies the anxiety. This helplessness when tools fail him makes him want to snap the pen in half."
+    },
+    {
+      "mold_id": "basic_l2_022",
+      "title": "The Window Daydream",
+      "content": "The second class on a weekday afternoon — the leaves outside the window sway in the wind, a bird perches on a branch. The child's thoughts drift out of the classroom and fly away with the bird. He's thinking about the game level from last night, or the picnic next weekend. The teacher's voice becomes a fuzzy background noise. Only a 'So-and-so, come answer this question!' snaps him violently back to reality, where he stands in a daze, not knowing what was asked."
+    },
+    {
+      "mold_id": "basic_l2_023",
+      "title": "The Desk Dividing Line",
+      "content": "His deskmate is a domineering person who always pushes his elbow over to claim territory. The child has scratched a line down the middle of the desk with a small knife and warns: 'Cross this line and it's my side!' The two of them engage in a silent elbow war over a few centimeters. This is not just territorial — it's a subtle power struggle between same-sex or opposite-sex deskmates in early adolescence."
+    },
+    {
+      "mold_id": "basic_l2_024",
+      "title": "The Confiscated Comic Book",
+      "content": "He's been secretly reading a comic book in his desk during class, just getting to the most exciting part, when suddenly a hand reaches over and snatches it away. He looks up — it's the homeroom teacher's face. In that moment, his heart turns to ash. Not only is the book gone, he has to write a self-criticism report and his parents will be called in. The fury at having his private entertainment space forcibly invaded and stripped away — mixed with fear — leaves him unable to lift his head for the entire class."
+    },
+    {
+      "mold_id": "basic_l2_025",
+      "title": "Desperately Wanting to Be Called On",
+      "content": "He knows this answer! The child raises his hand high — even his bottom leaves the chair — making 'me me me!' sounds, eyes eagerly fixed on the teacher. He longs to show what he knows, longs for praise. But the teacher calls on someone else who didn't even raise their hand. The raised hand lowers awkwardly; a wave of disappointment washes over him. He feels invisible."
+    },
+    {
+      "mold_id": "basic_l2_026",
+      "title": "The Blackboard That Won't Get Clean",
+      "content": "It's his turn to erase the blackboard, but the eraser is packed with chalk and the more he erases, the more white it gets — just smears of chalk residue. The teacher frowns and says 'clean it properly'. The child scrubs harder; chalk dust coats his hair and his arm aches. He performs this physical labor under the observation of the entire class, feeling inexplicably small and agitated — all he wants is to finish and get back to his seat."
+    },
+    {
+      "mold_id": "basic_l2_027",
+      "title": "The Gibberish of English Listening",
+      "content": "The tape recorder plays English at a speed like a machine gun. The child only catches a few words; the rest slides past him like static. The question asks 'what time does the man go to the train station?' — he completely missed the time. He can only stare at the options and randomly guess C. The sense of defeat from this language barrier leaves him with deep resentment toward English."
+    },
+    {
+      "mold_id": "basic_l2_028",
+      "title": "The Anxiety of Changing Seats",
+      "content": "The teacher announces that seating arrangements are changing. The entire class tenses up instantly. The child silently prays: please don't seat me next to that tattletale; please let me sit with my best friend; or at least let me be far from the trash can by the back door. This isn't just a geographical change — it's a reorganization of social circles, and fate is in the teacher's hands."
+    },
+    {
+      "mold_id": "basic_l2_029",
+      "title": "The Borrowed Correction Tape",
+      "content": "He made a spelling mistake and has no correction tape. He asks his deskmate to lend one; the deskmate passes it over reluctantly, warning 'don't use too much — it's almost out'. The child uses it with painstaking care, afraid of breaking it. This feeling of having to watch someone's face for a basic supply makes him quietly swear to himself that tomorrow he'll definitely buy the nicest correction tape himself."
+    },
+    {
+      "mold_id": "basic_l2_030",
+      "title": "The Tension of Reading Aloud",
+      "content": "In language arts class, he's called on to read a passage. He stands up, holding the book, feeling his hands shaking. He tries to read with expression and feeling, but his voice comes out dry and tight. He mispronounces a word and the whole class laughs. His face turns instantly crimson; the rest of the passage comes out in stumbles. He feels these few minutes stretch on for a century, still sweating after sitting back down."
+    },
+    {
+      "mold_id": "basic_l2_031",
+      "title": "The Arts and Crafts Glue Disaster",
+      "content": "In art class, he accidentally squeezes too much glue, sticking the colored paper into a wrinkled mess and getting it on his sleeve too. Looking at the beautiful projects his classmates are making, then looking at his own mess, his perfectionist tendencies fill him with extreme frustration. He wants to crumple the work up and throw it away. This helplessness of his hands not being able to keep up with his head makes him develop an aversion to artistic creation."
+    },
+    {
+      "mold_id": "basic_l2_032",
+      "title": "The Most Unbearable Last Period",
+      "content": "Friday afternoon last period — homeroom class meeting. The teacher is up front delivering lectures; the child's heart flew out the school gate long ago. He keeps glancing at the clock; the second hand moves slower than a snail. He sorts out his backpack under the desk, stuffing books in one by one, ready to sprint the moment the bell rings. This extreme longing for freedom makes each second of waiting an agony."
+    },
+    {
+      "mold_id": "basic_l2_033",
+      "title": "Forgetting to Bring Art Supplies",
+      "content": "Arriving at art class, he discovers he forgot his colored pencils. The teacher says those who didn't bring their materials should stand at the back. The child stands in the back of the class watching everyone draw, feeling like an outsider. He's too afraid to borrow any for fear of being scolded by the teacher. This punishment (shame) from being forgetful and scatterbrained is harder to bear than physical punishment — he feels like a failure."
+    },
+    {
+      "mold_id": "basic_l2_034",
+      "title": "The Odd One Out in Group Work",
+      "content": "The teacher says 'get into groups of four to discuss'. Everyone quickly finds a partner — except the child, sitting alone at his seat, no one coming to find him, too afraid to find someone himself. Watching all the lively groups around him, he feels like an island. In the end he gets forcibly inserted into a group by the teacher, and has to endure the group members' glance of 'ugh, now we have to drag this extra weight'."
+    },
+    {
+      "mold_id": "basic_l2_035",
+      "title": "The Secret Thrill of Being Praised",
+      "content": "This time his essay was read aloud by the teacher as a model. Although the name wasn't mentioned, everyone knows whose it was. The child bows his head and pretends to read, but the corners of his mouth are curling up wildly, his heart blooming with joy. This intellectual superiority and collective recognition enormously satisfies his vanity and self-esteem. He feels like all the effort this week was worth it."
+    },
+    {
+      "mold_id": "basic_l2_036",
+      "title": "Gossip in the Bathroom",
+      "content": "During the break in the bathroom, he overhears some older students talking about someone from his class. The child pricks up his ears — even though it doesn't concern him, he feels a thrill of peering into a secret. He learns who likes whom, who hates whom. This feeling of being 'in the know' makes him feel like he's grown up, like he's been plugged into some covert social network."
+    },
+    {
+      "mold_id": "basic_l2_037",
+      "title": "Who Is the Best Friend",
+      "content": "His best friend walked to the snack shop today holding hands with someone else — without inviting him. The child feels a strong sense of betrayal and jealousy. He deliberately gives his best friend the cold shoulder when they come back. When the other person asks 'What's wrong?', he says 'nothing'. This possessive need for the exclusivity of friendship is the primary source of social pain at this age."
+    },
+    {
+      "mold_id": "basic_l2_038",
+      "title": "The Snack Shop Temptation",
+      "content": "After school, everyone is at the snack shop buying spicy strips and snacks. The child reaches into his pocket — only the bus fare is there. Watching others eat with obvious enjoyment, he swallows hard and walks away pretending not to be interested. This social gap created by differing economic means makes him realize for the first time that 'pocket money' equals power and pleasure."
+    },
+    {
+      "mold_id": "basic_l2_039",
+      "title": "The Annoyance of Nicknames",
+      "content": "The class troublemaker gave him an unflattering nickname and everyone joined in the teasing. The child pretended not to care at first, but inside he was very hurt. Every time he hears that nickname, it feels like a pinprick. He tries to push back, or dish one out in return, but the other person just calls it out even louder. This is mild but persistent verbal bullying."
+    },
+    {
+      "mold_id": "basic_l2_040",
+      "title": "Trading Game Cards",
+      "content": "He has a rare holographic card, and a circle of male classmates gathers to admire it with envy. The child feels enormously satisfied. Someone proposes trading three common cards for it — he puts on a pose of lofty refusal. In the end, under everyone's pleading, he strikes a favorable deal. This micro-market transaction lets him experience the influence that social capital brings."
+    },
+    {
+      "mold_id": "basic_l2_041",
+      "title": "The Group Activity He Doesn't Want to Join",
+      "content": "The class is rehearsing a choral performance on the weekend. The child doesn't want to go at all — he thinks it's silly and it takes up his gaming time. But he doesn't dare ask for a day off, afraid of looking like he doesn't fit in. He even secretly hopes to be sick that day, or for heavy rain. This helplessness of personal wishes being suppressed by collective pressure makes him feel confined and unfree."
+    },
+    {
+      "mold_id": "basic_l2_042",
+      "title": "That Really Cool Older Student",
+      "content": "The older student shooting hoops on the playground has slightly long hair and walks with an easy confidence. The child sneaks a glance every time he passes by, thinking he's incredibly cool. He even imitates the older student's walking posture, or goes to buy the same brand of drink. This is a form of idol worship and imitation — of 'maturity' and 'strength'."
+    },
+    {
+      "mold_id": "basic_l2_043",
+      "title": "The Love Note He Didn't Dare Deliver",
+      "content": "He wrote a note to the girl in the next class — it just says 'Hello', but his hand is shaking. He walks to her classroom door, sees her laughing with someone else, and his courage deflates instantly. The note is crumpled and thrown in the trash. This vague, never-begun, already-ended first crush is mixed with sweetness and extreme self-doubt."
+    },
+    {
+      "mold_id": "basic_l2_044",
+      "title": "The Awkwardness of Being Asked for a Loan",
+      "content": "A classmate asks to borrow money for water, promising to pay back tomorrow. The child doesn't want to lend it — afraid the classmate will forget — but also doesn't want to damage the friendship. After much hesitation, he lends it. And sure enough, the classmate genuinely forgets the next day. The child spends the entire day thinking about how to bring it up. Every class, he's tangled up over it. This tension between money and friendship is a huge social puzzle for him."
+    },
+    {
+      "mold_id": "basic_l2_045",
+      "title": "The Birthday Party Guest List",
+      "content": "His birthday is coming up, and he can invite five classmates to his house. He sits with a pen and writes and crosses names out. Inviting A means he can't not invite B; inviting C means risking troublemaking. This is practically a political battle. He carefully balances all the relationships, afraid of offending anyone with a single guest list."
+    },
+    {
+      "mold_id": "basic_l2_046",
+      "title": "The Post That Got No Likes",
+      "content": "He finally has his own phone and posts his first status update, with a photo he thinks looks really cool. Ten minutes pass. No likes. An hour later — still nothing. The child keeps refreshing, starting to wonder: do I have no friends? Is the photo ugly? Finally, he quietly deletes the post and pretends nothing happened."
+    },
+    {
+      "mold_id": "basic_l2_047",
+      "title": "Sharing Bubble Tea After School",
+      "content": "A few good friends pool their money and buy one cup of bubble tea, sticking in several straws to share. Even though it's not exactly hygienic, they all crowd together heads touching, sharing the sweet liquid and today's jokes. That sense of belonging and intimacy makes the child feel completely content. This is their small-circle ritual."
+    },
+    {
+      "mold_id": "basic_l2_048",
+      "title": "A Secret That Has to Be Kept",
+      "content": "A friend tells him a secret and threatens 'if you tell anyone you're a dog'. The child thinks the secret is extremely juicy (like who broke the window), and it's weighing on him — he really wants to tell someone else. He struggles painfully between keeping his word and the irresistible urge to gossip. The secret inside him feels like it's about to explode."
+    },
+    {
+      "mold_id": "basic_l2_049",
+      "title": "Chosen as Team Captain",
+      "content": "In PE class free time, the teacher makes him team captain for basketball to choose players. At that moment, he possesses supreme power. Looking at the expectant faces, he first picks his best friend, then the best basketball player. This exhilarating sense of control over others' fates gives him a small rush — and lets him taste the flavor of power."
+    },
+    {
+      "mold_id": "basic_l2_050",
+      "title": "The Awkward Matching Outfit",
+      "content": "He wears a new outfit to school — and discovers he's wearing the exact same thing as someone he dislikes. That sense of 'one-of-a-kind uniqueness' is instantly shattered, replaced by the anxiety of comparison: who wears it better? Will people talk? He wants to go home and change immediately, and spends the whole day avoiding that person."
+    },
+    {
+      "mold_id": "basic_l2_051",
+      "title": "Truth or Dare",
+      "content": "Playing Truth or Dare at a gathering. The bottle points to him. 'Truth' — afraid of private questions. 'Dare' — afraid of embarrassment. He chooses dare: go up to a stranger and say 'I am a pig'. He completes the mission blushing red amid everyone's cheering, deeply embarrassed but also feeling a wild exhilaration of belonging."
+    },
+    {
+      "mold_id": "basic_l2_052",
+      "title": "Social Media Contact Lists",
+      "content": "Organizing contact groups on social media. 'Best friends', 'regular classmates', 'people I don't like'. He surveys the list like a king, using group assignments to define the closeness and distance of each relationship. This exercise of digital social power gives him a feeling of orderliness — and a certain cold clarity."
+    },
+    {
+      "mold_id": "basic_l2_053",
+      "title": "Self-Study Period Without the Teacher",
+      "content": "The teacher went to a meeting and left everyone to study independently. The classroom gradually boils like a pot of water. Someone stands guard at the door, others pass notes, others eat snacks. The child joins the celebration, feeling like he's rebelling against authority. When the lookout shouts 'The teacher's coming!', the whole class falls dead silent in an instant. The conspiratorial complicity of this group mischief gives him a thrilling buzz."
+    },
+    {
+      "mold_id": "basic_l2_054",
+      "title": "The Annoyance of an Unreturned Book",
+      "content": "He lent his favorite comic book to a classmate, who then lost or dirtied it. The child is heartbroken, but the classmate just says offhandedly 'sorry, I'll buy you another one'. It's not about the money — it's the fury of having a beloved possession desecrated. He swears he will never lend a book to anyone ever again."
+    },
+    {
+      "mold_id": "basic_l2_055",
+      "title": "The Sports Day Cheer Speech",
+      "content": "He's been forced to write a cheer speech for Sports Day. 'To the 100-meter runners, you are the arrow unleashed...' — these kinds of clichés make him feel sick writing them. But he still hopes to hear his name read out over the school PA system. When the broadcast actually reads his name, even though nobody is listening, he sneaks a small straightening of his spine, pretending to admire the scenery."
+    },
+    {
+      "mold_id": "basic_l2_056",
+      "title": "Competing Over Stationery",
+      "content": "The deskmate bought a multi-function automatic pencil case — it has a spring-launch mechanism and a combination lock. The child looks at his own old tin pencil box, feeling a sour pang. He goes home and tells Mom his pencil box is broken and he needs a new one — really just to save face in front of his peers. The seed of material comparison sprouts inside a small pencil case."
+    },
+    {
+      "mold_id": "basic_l2_057",
+      "title": "Being Teased as a 'Couple'",
+      "content": "Because he often talks to a classmate of the opposite sex, the class starts teasing them as a couple. On the surface the child angrily protests 'Stop making things up!', face turning red — but inside, he feels something strangely different. He starts deliberately avoiding that classmate, but his eyes can't help seeking them out. This hazy awakening of sexual awareness leaves him both shy and confused."
+    },
+    {
+      "mold_id": "basic_l2_058",
+      "title": "Using the Latest Slang",
+      "content": "A new meme or phrase is going around the class (like 'GOAT' or 'no cap'). The child finds it meaningless at first, but starts using it frequently to avoid being left behind. When he says it and everyone gives a knowing nod, he feels like he's 'in the know'. Language becomes the password for peer acceptance."
+    },
+    {
+      "mold_id": "basic_l2_059",
+      "title": "Running into a Classmate at Tutoring",
+      "content": "He runs into a classmate from school at a weekend tutoring session. Even though they barely speak at school, here they feel like long-lost family. They bond over complaining about the tutoring teacher and lamenting the homework together. This temporary alliance built in 'shared suffering' is closer than their usual relationship."
+    },
+    {
+      "mold_id": "basic_l2_060",
+      "title": "The Breakup Letter",
+      "content": "He ceremonially writes a 'friendship ended' letter to a friend, listing the friend's 'crimes' and drawing a picture of cutting ties. When he hands it over, he feels like a tragic hero. But deep down he's hoping the friend will come and apologize. This dramatic approach to social conflict is a clumsy attempt at imitating the dramatic adult world of falling out."
+    },
+    {
+      "mold_id": "basic_l2_061",
+      "title": "The Moment of Locking His Room",
+      "content": "The child comes home and the very first thing he does is close his bedroom door and press the lock button. With a click, the world is shut out. Mom knocks from outside: 'Why are you locking the door?' He says impatiently 'Changing clothes!' Really, he just wants an absolutely private space to zone out, pick at his feet, or make faces at the mirror. This is the self-aware claim on physical space that comes with growing up."
+    },
+    {
+      "mold_id": "basic_l2_062",
+      "title": "The Hyper-Alert Ears of Sneaking a Phone",
+      "content": "Hiding under the covers at night playing the phone, his hearing becomes unnaturally sharp. Are those footsteps Dad or Mom? Is that pause outside the door someone listening? The moment a hand touches the door handle, the child will, at light speed, stuff the phone under the pillow and close his eyes to fake sleep. This cat-and-mouse game keeps his nerves on a knife's edge — a guilty thrilling rush."
+    },
+    {
+      "mold_id": "basic_l2_063",
+      "title": "The Diary With a Lock",
+      "content": "He bought a diary with a combination lock and hid the key in his sock. What's inside is actually pretty mundane: who looked at him today, what he wants to eat tomorrow. But he treats it as a top-secret classified file. If he notices the diary has been moved, he'll suspect his parents of reading it, triggering a crisis of trust. Privacy is the thing he values most right now."
+    },
+    {
+      "mold_id": "basic_l2_064",
+      "title": "The Battle Over Not Wanting to Shower",
+      "content": "Summer is fine, but bathing in winter is practically torture. The child delays with excuses — homework isn't done, stomachache. Once forced into the bathroom, he then doesn't want to come out, playing in the water for a long time. Bathing is an interruption to his current entertainment state. His concern for personal hygiene is far lower than his concern for video games."
+    },
+    {
+      "mold_id": "basic_l2_065",
+      "title": "The Dinner Table Lecture",
+      "content": "He was actually hungry for dinner, but Dad starts asking about test scores and Mom starts nagging 'eat more vegetables'. The food instantly loses all flavor. The child buries his head and shovels food, trying to use the sound of chewing to drown out the parental lecturing, or eating quickly and escaping from the table. The dinner table has become a battlefield of family education, making him develop a physical aversion to family meals."
+    },
+    {
+      "mold_id": "basic_l2_066",
+      "title": "Hiding the Test Paper",
+      "content": "The failed test paper has been handed back and needs a parent's signature. The child tucks it under the very bottom stack of books, or hides it under the mattress. He thinks about how to forge Dad's signature, or finds the right moment (like when Dad is in a good mood) to bring it out. This Sword of Damocles hanging over his head makes the entire weekend a state of sitting on pins and needles."
+    },
+    {
+      "mold_id": "basic_l2_067",
+      "title": "The TV-Watching Posture",
+      "content": "When his parents aren't home, the child props his feet up on the coffee table, eating snacks while watching TV — savoring this 'lord of the manor' treatment. At the sound of the door opening, he springs up instantly, turns off the TV (even pressing the back panel to check if it's warm), straightens his posture, and opens a book to study. This double-life survival skill has been honed to perfection."
+    },
+    {
+      "mold_id": "basic_l2_068",
+      "title": "Bargaining Over Chores",
+      "content": "Mom asks him to take out the trash. He says 'In a minute — let me finish this level'. Half an hour passes and he hasn't moved. Mom gets angry. Only then does he go, grudgingly, muttering 'All you do is boss me around'. He feels chores are a waste of his life and always tries to use 'I'm busy studying' as an excuse to escape labor."
+    },
+    {
+      "mold_id": "basic_l2_069",
+      "title": "Longing for a Pet",
+      "content": "He sees someone walking a dog on the street and is so envious he can barely walk. He comes home and pesters his parents to get a dog. Even swearing 'I'll feed it myself, clean up after it myself', his parents still say no. He feels deeply disappointed, convinced his parents don't understand his loneliness. He starts 'cloud-adopting' pets online, or lavishing excessive affection on stray cats he finds by the road."
+    },
+    {
+      "mold_id": "basic_l2_070",
+      "title": "Where the Lunar New Year Money Goes",
+      "content": "He's collected a fat stack of red envelopes for the new year, barely warm in his hands, when Mom declares 'I'll keep this for you for college'. The child watches the money disappear, mentally knowing this money will very likely never come back. He feels the helplessness of having financial ownership stripped from him, privately swearing that next year he will definitely hide a few bills for himself."
+    },
+    {
+      "mold_id": "basic_l2_071",
+      "title": "Midnight Hunger",
+      "content": "Puberty growth spurts — at 10 PM he's suddenly starving. Nothing ready-made in the kitchen. The child sneaks off to make instant noodles, trying not to make a sound. In the quiet depth of night, smelling the noodle aroma, eating junk food, watching his phone — this is an against-the-rules, entirely his-own happy time."
+    },
+    {
+      "mold_id": "basic_l2_072",
+      "title": "Not Wanting to Wear Long Underwear",
+      "content": "It's gotten cold and Mom forces him to wear thermal underwear. The child thinks long underwear makes his legs look thick and is unfashionable, and absolutely refuses. Before going out he rolls his trouser legs up to expose his ankles, proving his cold resistance (or fashionability). This isn't just an aesthetic battle — it's a fight over bodily autonomy. Even shivering in the cold wind, he must maintain his style."
+    },
+    {
+      "mold_id": "basic_l2_073",
+      "title": "The Big Clean-Up Disaster",
+      "content": "Drafted as a worker for the big clean-up, he's in charge of wiping windows. The child wipes randomly with a rag, leaving streak marks everywhere. Mom criticizes him for being careless. He feels very wronged: I was doing something! This sense of failure from having the value of his labor not recognized makes him hate doing chores even more."
+    },
+    {
+      "mold_id": "basic_l2_074",
+      "title": "Overhearing Parents Argue",
+      "content": "In the middle of the night, he hears his parents arguing in hushed voices in the next room, catching the words 'money' and 'divorce'. The child hides under the blanket, not daring to make a sound, heart hammering. He feels fear and helplessness — the feeling that this home, this safe haven, is shaking. The next morning he has to pretend he heard nothing. This psychological weight makes him go silent."
+    },
+    {
+      "mold_id": "basic_l2_075",
+      "title": "Collecting Strange Things",
+      "content": "The child's drawer is full of junk: empty pen refills, pretty candy wrappers, strangely shaped rocks. Mom wants to throw it all away; he desperately protects it. These items — garbage in adult eyes — are the carriers of his memories and witnesses to his personal history. Protecting this 'junk' is protecting his spiritual world."
+    },
+    {
+      "mold_id": "basic_l2_076",
+      "title": "Not Wanting to Visit Relatives",
+      "content": "Holiday time means visiting various relatives. The child resists intensely, because going there means being asked 'what were your test scores?', 'have you grown taller?' and being forced to perform for the adults. He sits on the relative's sofa, smiling falsely, playing on his phone, an outsider. He hates this hypocritical social ritual and just wants to go home and lie down."
+    },
+    {
+      "mold_id": "basic_l2_077",
+      "title": "Cooking for the First Time",
+      "content": "Parents aren't home — he decides to cook noodles by himself. He puts in too much water, overcooks the noodles, and adds too much salt. The result looks terrible and tastes odd, but this is the first complete meal he's made independently. The child eats it with gusto and takes a photo to post on his social media and show off. This is the satisfaction of having unlocked a life skill."
+    },
+    {
+      "mold_id": "basic_l2_078",
+      "title": "Noticing Gray Hairs",
+      "content": "He catches a glimpse of white hair at Dad's temple, or wrinkles at the corner of Mom's eye. The child's heart sinks suddenly — he realizes his parents are getting old, that they're no longer the all-powerful superheroes they once seemed. A complex emotion washes over him: bittersweetness, fear, and a sense of responsibility. He might suddenly become a little more considerate — even if only for ten minutes."
+    },
+    {
+      "mold_id": "basic_l2_079",
+      "title": "The Bathroom Concert",
+      "content": "The bathroom has great reverb when bathing. The child holds the showerhead like a microphone and belts out pop songs at the top of his lungs, feeling like a superstar. He loses himself in his own singing — until a knock comes at the door: 'hurry up, stop the wailing!' The bathroom is the only stage where he can release himself completely without restraint."
+    },
+    {
+      "mold_id": "basic_l2_080",
+      "title": "The Stationery Excuse",
+      "content": "To go out to browse or buy toys, he lies to his parents about needing to buy pens and notebooks. He takes the money and heads straight to a gift shop, buying lots of decorative but impractical stationery — or sneaking to buy a comic book. Back home these 'contraband' items must be hidden. This small lie told to satisfy material desire leaves him both excited and guilty."
+    },
+    {
+      "mold_id": "basic_l2_081",
+      "title": "The Pimple That Erupted Overnight",
+      "content": "Looking in the mirror in the morning, he sees a large, red, swollen pimple on his forehead. This is a catastrophe! He tries to cover it with his hair fringe, or squeezes it with his finger (which hurts a lot). He's convinced the entire class will be staring at this pimple all day. This excessive focus on and anxiety about appearance marks the eruption of pubescent self-consciousness."
+    },
+    {
+      "mold_id": "basic_l2_082",
+      "title": "Height Anxiety",
+      "content": "When the class seating is arranged by height, the child discovers he's been placed in the first three rows (the short zone). Looking at the classmates in the back who are shooting up in height, he feels a deep inferiority complex. He comes home and drinks milk obsessively, does jump rope, measures his height constantly. Every centimeter of growth is to him an increase in dignity."
+    },
+    {
+      "mold_id": "basic_l2_083",
+      "title": "The Voice Crack of Puberty",
+      "content": "The boy's voice suddenly breaks in the middle of a sentence, cracking into an embarrassing quack. He's so startled he stops speaking loudly, afraid of being mocked. Before every sentence he clears his throat, trying to find his original voice — in vain. He feels shame and panic about this out-of-control physical change and becomes even more quietly withdrawn."
+    },
+    {
+      "mold_id": "basic_l2_084",
+      "title": "The Alarm of First Puberty Changes",
+      "content": "His or her body experiences a physical change never felt before (such as a first period or first nocturnal emission). Even though there was a health class about it, when it actually happens, panic sets in. He or she feels dirty, ashamed, and doesn't dare tell parents — secretly dealing with stained clothing. This growing-up secret makes them feel like an outcast, while also marking the end of childhood."
+    },
+    {
+      "mold_id": "basic_l2_085",
+      "title": "Staring at Someone",
+      "content": "He used to find the opposite sex annoying. Now he suddenly finds the girl/boy in the next class attractive. He sneaks glances during morning exercises, looking for the other person. When passing their classroom he deliberately speaks loudly to attract attention. This vague fondness makes him both excited and afraid of being found out. The diary starts to fill with code names and abbreviations."
+    },
+    {
+      "mold_id": "basic_l2_086",
+      "title": "Thinking He's Too Fat or Too Thin",
+      "content": "He starts caring about his body. He thinks his legs are too thick, or his arms too skinny. Girls start dieting; boys secretly practice push-ups. They scrutinize their developing bodies with harsh, sometimes distorted, aesthetic standards, agonizing over every change in weight. The body is no longer just a vessel — it's a business card displaying who they are."
+    },
+    {
+      "mold_id": "basic_l2_087",
+      "title": "The Blurry World of Nearsightedness",
+      "content": "Words on the blackboard start to double; squinting doesn't help. The child knows he's nearsighted but doesn't dare tell his parents — afraid of being scolded for playing too much on his phone, and afraid glasses will make him uglier. He copies from the deskmate's notes and guesses from what he hears. Until he literally cannot see, forces himself to get glasses, and at the moment he puts them on and the world becomes sharp and clear — he feels moved and remorseful at once."
+    },
+    {
+      "mold_id": "basic_l2_088",
+      "title": "The Trouble with Body Hair",
+      "content": "He or she notices a light mustache appearing on the upper lip (for girls) or leg hair getting darker (for boys). He or she finds it ugly and wants to cut or shave it off with scissors. The appearance of these secondary sexual characteristics makes them feel like an incompletely evolved primate. They research secretly in the bathroom how to remove this 'extra' hair."
+    },
+    {
+      "mold_id": "basic_l2_089",
+      "title": "The Embarrassment of Body Odor",
+      "content": "After exercising, he smells a sweaty, musty smell from his own body. He didn't care about this before, but now it feels like social suicide. He dashes to the bathroom to wipe himself down with water, or sprays floral water to mask it. He starts worrying about managing body odor and demands to buy deodorant or cologne — a projection of social self-esteem onto the physical body."
+    },
+    {
+      "mold_id": "basic_l2_090",
+      "title": "The First Deep Thought About Death",
+      "content": "Maybe a pet died, or an elder passed away. For the first time, the child truly realizes that 'death' means disappearing forever. Lying in bed at night, thinking about how he himself will die one day — and his parents too — he shakes with fear and cannot sleep. This existential crisis fills him with reverence for life and a sense of its transience."
+    },
+    {
+      "mold_id": "basic_l2_091",
+      "title": "The Childish Hobby He Won't Admit",
+      "content": "He's already in middle school, but still secretly loves watching superhero cartoons or playing with stuffed animals. When classmates find out, they mock him as 'immature'. At home he plays secretly; at school he pretends to be mature, talking about celebrities and games. This suppression of his true interests is done to keep up the social persona of 'growing up'."
+    },
+    {
+      "mold_id": "basic_l2_092",
+      "title": "Imagining He's the Main Character",
+      "content": "Walking with earphones in listening to music, he feels like the main character of a movie, with everyone around him just NPCs. He imagines the school suddenly being attacked, and he steps up to save the whole class — or he suddenly gains superpowers. These 'chuunibyou' fantasies are a shot of heroism in his otherwise mundane daily life, keeping him going through boring routines."
+    },
+    {
+      "mold_id": "basic_l2_093",
+      "title": "The Late-Night Emo Moment",
+      "content": "Deep at night, the sadness sets in. Listening to melancholy songs, he remembers some small thing from during the day and suddenly feels like the most miserable person in the world. He posts something melodramatic online (visible only to himself or a selected group). This self-amplification and wallowing in emotion is the classic behavior of adolescent mood swings."
+    },
+    {
+      "mold_id": "basic_l2_094",
+      "title": "Astrology and Superstition",
+      "content": "His weekly horoscope says 'avoid travel', and the child genuinely feels a bit nervous about going out. He's convinced horoscope analysis is uncannily accurate — it's basically describing him. The Barnum Effect gives him the feeling of being understood, and he seeks a sense of control over the future and excuses for his personality flaws in the mystical."
+    },
+    {
+      "mold_id": "basic_l2_095",
+      "title": "Copying His Idol's Outfit",
+      "content": "The celebrity he likes wore ripped jeans; he absolutely must buy a pair — or tear holes in his good trousers. He feels this is what it means to be cool. His parents think it looks like beggar's clothes. But he considers it a matter of faith. By imitating his idol, he tries to build a unique (though often trend-following) personal style."
+    },
+    {
+      "mold_id": "basic_l2_096",
+      "title": "The Physical Exam He Can't Face",
+      "content": "School physical — undressing is required for the external exam. The child finds this extremely embarrassing and reluctantly undresses, or undresses and then covers himself up. Being exposed in front of the doctor and classmates makes him feel his dignity stripped away. His sense of bodily privacy reaches its peak — any prying gaze triggers alarm bells."
+    },
+    {
+      "mold_id": "basic_l2_097",
+      "title": "Curses in the Diary",
+      "content": "The teacher scolded him; he didn't dare talk back. He comes home and goes wild writing bad things about the teacher in his diary, even drawing circles and cursing them. After venting, he gets a little scared of being discovered, tears out the page and burns it or flushes it down the toilet. This is his secret ritual for processing anger and powerlessness."
+    },
+    {
+      "mold_id": "basic_l2_098",
+      "title": "Faking a Laugh to Fit In",
+      "content": "Everyone is laughing at a joke that he actually doesn't get. He fakes a laugh anyway — because not laughing makes him look out of place. He has learned to put on a social mask, hiding his real feelings. This leaves him with the exhaustion that comes with growing up."
+    },
+    {
+      "mold_id": "basic_l2_099",
+      "title": "Dissatisfied with His Own Name",
+      "content": "He suddenly decides his name is too old-fashioned, or too common. He wants to change it, or give himself a cool English nickname or online handle. He practices stylized versions of his signature on the covers of his textbooks. This is his attempt to reshape his own identity at the symbolic level."
+    },
+    {
+      "mold_id": "basic_l2_100",
+      "title": "Staring at the Stars",
+      "content": "Walking home from evening study hall, he looks up and sees a sky full of stars (or in the city, just one or two). The child stops in his tracks, feeling the vastness of the universe and the smallness of himself. In that instant, exams, rankings, social worries all seem to matter less. This is a brief, transcendent philosophical moment."
+    }
+  ]
+}

@@ -1,0 +1,510 @@
+{
+  "metadata": {
+    "age_group": "Level_1_Preschool",
+    "type": "BASIC_WORLD",
+    "count": 100,
+    "description": "Daily life scenario molds for children aged 3-7, containing low-risk events related to physiology, emotions, and cognitive exploration."
+  },
+  "molds": [
+    {
+      "mold_id": "basic_l1_001",
+      "title": "Not Wanting to Leave the Cozy Bed",
+      "content": "Morning sunlight filters through a crack in the curtains, forming a bright patch on the floor. The familiar thud-thud-thud of Mom chopping vegetables in the kitchen drifts in. The child rolls over in the warm covers, thinking the blanket feels as soft as a cloud, completely unwilling to face the slightly cool air. He buries his head under the pillow, trying to block the light, wishing he didn't have to go to preschool today so he could lie in bed all day staring at the patterns on the ceiling. He's waiting for Mom's third call — that will be the final notice to get up."
+    },
+    {
+      "mold_id": "basic_l1_002",
+      "title": "The Missing Blue Sock",
+      "content": "Today he must wear the blue socks with the little car pattern, because they are today's lucky socks. The left one is already on, but the right one is nowhere to be found. The child lies face-down on the floor, cheek pressed against the cold tile, peering under the bed — only dusty toy blocks. He starts to feel anxious, convinced that without this sock, the whole day will go wrong. He yanks clothes out of the wardrobe and scatters them everywhere, nearly in tears, as though this one sock is the most important thing in the world."
+    },
+    {
+      "mold_id": "basic_l1_003",
+      "title": "The Toothpaste Foam Monster",
+      "content": "Strawberry-flavored toothpaste is squeezed onto the toothbrush — a little too much — and a blob drops into the sink. The child faces the mirror and begins brushing, mouth full of sweet foam. Instead of spitting it out, he puffs up his cheeks and pushes the foam to the edges of his mouth, making faces at himself in the mirror, feeling like a fire-breathing dragon puffing white smoke. Mom calls from outside, 'Brush faster — stop playing with the water!' But he finds watching the tap water rush down and scatter the foam a wonderfully satisfying process."
+    },
+    {
+      "mold_id": "basic_l1_004",
+      "title": "The Button That Won't Button",
+      "content": "The buttonhole on this new shirt is too tight, and his fingers won't cooperate. The child bows his head, chin against his chest, struggling to push the round button through the tiny hole. The harder he tries, the more it refuses — his fingers are turning red from squeezing. A feeling of defeat washes over him; it feels like the shirt is deliberately fighting back. He shakes his hands in frustration, shouting 'I don't want to wear this!', even feeling the urge to tear the shirt apart. This isn't just getting dressed — it's anger at fine motor skills that haven't fully developed yet."
+    },
+    {
+      "mold_id": "basic_l1_005",
+      "title": "The Milk Mustache",
+      "content": "Breakfast is a cup of warm milk. The child cups the mug in both hands — it's a little large for him — and carefully takes a big sip. When he puts the cup down, a ring of white milk sits on his upper lip. Dad sees it and laughs, calling him 'Santa Claus'. The child sticks out his tongue and tries hard to lick it off, the tip of his tongue touching wet, ticklish skin. He thinks this game is fun and deliberately takes another sip to make the 'mustache' thicker, eagerly awaiting the family's laughter."
+    },
+    {
+      "mold_id": "basic_l1_006",
+      "title": "The Hated Boiled Egg",
+      "content": "A peeled boiled egg sits in the bowl, the white pale and tender — but the yolk inside is what the child hates most. He finds the yolk too dry, like eating sand, and worries it will choke him. He uses a spoon to chip away the white piece by piece and eat it, leaving the intact yolk ball sitting in the bottom of the bowl. Under Mom's stern gaze, he tries to mash the yolk into the porridge and pretend it doesn't exist. It's a silent battle of wills between personal taste preferences and family mealtime rules."
+    },
+    {
+      "mold_id": "basic_l1_007",
+      "title": "Pre-Departure Procrastination",
+      "content": "Shoes are on, backpack is on — but at the very last second before stepping out the door, the child announces, 'I need to pee.' This happens every morning, right on cue. There isn't really much urgency to go — it's just an unconscious resistance to leaving home and entering the group environment. He shuffles around in the bathroom, counting the flower patterns on the tiles, playing with the toilet paper roll, trying to make time stop at this one moment. From outside the door comes the sound of a parent's helpless sigh and someone checking their watch."
+    },
+    {
+      "mold_id": "basic_l1_008",
+      "title": "The Number Game in the Elevator",
+      "content": "Every time they get in the elevator, the child always rushes to press the floor button. Limited by his height, he can only stand on tiptoe and stretch his arm to reach the '1'. The moment his fingertip presses down and the button lights up red, he feels a surge of control. He silently counts down as the display changes from '12' slowly down to '1'. If the elevator stops in the middle and a stranger gets on, he immediately ducks behind his father's legs and warily observes the stranger's shoes."
+    },
+    {
+      "mold_id": "basic_l1_009",
+      "title": "The Stray Cat by the Road",
+      "content": "On the way to preschool, an orange stray kitten pops out from the bushes. The child immediately stops, tugging the adult's hand and refusing to move. The kitten lets out a soft 'meow', and the child decides that's the most adorable sound in the world. He wants to pet it but the adult stops him. He walks three steps and looks back once, worrying the kitten hasn't had breakfast, even thinking about getting the crackers from his backpack. This natural compassion for a small living creature makes him completely forget his school-going anxiety."
+    },
+    {
+      "mold_id": "basic_l1_010",
+      "title": "The Preschool Gate",
+      "content": "The colorful gate of the preschool comes into view in the distance, with the teacher standing at the entrance. The child's hand instinctively clutches the edge of the parent's clothes. The air smells of disinfectant. Other children nearby are crying, and that emotion is contagious. Even after a whole semester, there's still that little lurch in the heart at the moment of goodbye. He takes a deep breath, accepts the temperature check, releases his grip, and walks toward that noisy little society — pausing to look back once at his parents' retreating figures."
+    },
+    {
+      "mold_id": "basic_l1_011",
+      "title": "The Morning Exercise Embarrassment",
+      "content": "The music comes on over the loudspeaker — it's the familiar 'What a Wonderful World'. Everyone is waving their arms, but the child has suddenly forgotten whether the next move is a kick or a clap. He sneaks a peek at the kid beside him and discovers everyone is doing different things — now he's even more confused. He freezes mid-motion, one hand raised in the air, feeling like the teacher is staring right at him. His face flushes hot. This shame at 'falling out of sync' in a group setting is the child's first taste of social pressure."
+    },
+    {
+      "mold_id": "basic_l1_012",
+      "title": "Fighting Over the Red Block",
+      "content": "In the block area, the child is building a super castle — just one more red rectangular block needed for the flag on top. But another hand reaches for the same block at the same time. It's the tallest boy in the class. Both hands grab opposite ends of the block and neither will let go. There is no verbal exchange — only hard tugging and faces turning red. In the child's heart burns indignation and fury: 'I saw it first!' This is a primal war over the ownership of resources."
+    },
+    {
+      "mold_id": "basic_l1_013",
+      "title": "The Teacher's Praise Sticker",
+      "content": "For eating the cleanest plate of food, the teacher walks over and sticks a little red flower sticker on the child's forehead. In that instant, the child feels like the best person in the whole world. He sits up extra straight and holds his head extra high, wanting every child in the class to see the red dot. He doesn't even dare touch it with his hand, afraid of knocking it off. This affirmation from authority fills him with dopamine for the entire rest of the day."
+    },
+    {
+      "mold_id": "basic_l1_014",
+      "title": "The Fear of Wetting His Pants",
+      "content": "During nap time, everyone is lying in their small beds. The child suddenly feels the urge to use the bathroom, but everything around him is quiet and the teacher is far away writing lesson plans. He doesn't dare speak up — afraid of waking others and being scolded, afraid of others knowing he needs to go. He clamps his legs together and squirms under his blanket, enduring to his absolute limit. Each second feels like a year. He is engaged in an agonizing mental battle between 'raising his hand' and 'wetting the bed'."
+    },
+    {
+      "mold_id": "basic_l1_015",
+      "title": "The Disliked Afternoon Snack",
+      "content": "The afternoon snack is stewed pear water. The child hates the grainy texture of pear and its strange sweetness. All the other children are drinking happily — only he stares blankly at his cup. The teacher comes by and encourages him to drink it. He picks up the cup, smells the liquid, and nearly gags. He tries to pour the pear water into the empty cup next to him while the teacher isn't looking, or holds it in his mouth and pretends to swallow. It's a feeling of helplessness — barely surviving under collective rules."
+    },
+    {
+      "mold_id": "basic_l1_016",
+      "title": "The Secret Base Under the Slide",
+      "content": "Under the elephant slide on the playground, there's a narrow space — the secret base of the child and his best friend. They hide inside, the noise from outside becoming muffled. They dig holes in the dirt, burying 'treasure' (actually a colorful rock). In here they trade stickers they've brought from home and talk bad about the teacher. This tiny space offers enormous security — it's an independent kingdom that belongs only to them."
+    },
+    {
+      "mold_id": "basic_l1_017",
+      "title": "Ten Minutes of Being Left Out",
+      "content": "Everyone is playing 'Fox and Hen'. The child wants to join, but the child playing the fox says 'You can't play — you run too slow.' The child stands on the side, watching them scream and run, feeling like a ghost. He pretends to be looking at ants on the ground, but tears are already welling up in his eyes. He kicks a small pebble at his feet, telling himself 'I didn't even want to play that much anyway', using self-comfort to ward off the pain of rejection."
+    },
+    {
+      "mold_id": "basic_l1_018",
+      "title": "The Art Class Accident",
+      "content": "The child is drawing a family portrait — pressing too hard, the blue crayon suddenly snaps in two with a loud crack. That was his favorite color. Looking at the broken crayon, a wave of perfectionist emotion erupts. He feels this drawing is ruined. His mood is ruined too. He wants to cry, wants to crumple the paper into a ball. Something adults would consider trivial is an absolute catastrophe in a child's world."
+    },
+    {
+      "mold_id": "basic_l1_019",
+      "title": "Watching at the School Gate at Pick-Up Time",
+      "content": "Pick-up time arrives. The gate opens and parents pour in. One by one, children are taken away; the classroom empties. The child leans against the window, standing on tiptoe, searching for that familiar face in the crowd. Each adult who enters makes his heart leap. If he's the last one left, the fear of 'being forgotten' will swallow him whole. The moment Mom appears, all his pent-up emotions dissolve into a full sprint toward her."
+    },
+    {
+      "mold_id": "basic_l1_020",
+      "title": "Sand in His Pockets",
+      "content": "Back home while taking off his pants, Mom discovers his pockets are completely full of sand. It's sand the child carefully selected from the sandpit today — what adults would consider just dirty grit. Mom scolds him for making a mess at home and wants to throw it away. The child fiercely protects his pockets, crying and insisting those are gifts for Mom. This is a violent collision between adult concepts of cleanliness and a child's aesthetic world."
+    },
+    {
+      "mold_id": "basic_l1_021",
+      "title": "The Best Friend's Break-Up Declaration",
+      "content": "Over a fight about a ball, the child shouts at his best friend: 'I'm not playing with you anymore! We're not friends!' The moment the words are out, he feels a flash of vindictive satisfaction — followed immediately by regret. During afternoon free play, the two of them ignore each other, but their eyes keep sneaking sideways glances. The cold war leaves him feeling hollow. He waits for a way to make up — even if it's just the other person handing him a block."
+    },
+    {
+      "mold_id": "basic_l1_022",
+      "title": "The Horror of Losing a Tooth",
+      "content": "A lower front tooth has come loose — his tongue can feel it wobbling when he presses it. The child has heard from other kids that getting a tooth pulled out means a lot of blood and a lot of pain. He won't eat apples and won't speak too loudly, scared the tooth will suddenly fall out and he'll accidentally swallow it. He feels an instinctive fear of losing part of his body, and develops deep misgivings about 'growing up'. He checks his reflection in the mirror every few minutes."
+    },
+    {
+      "mold_id": "basic_l1_023",
+      "title": "The Glue Disaster in Arts and Crafts",
+      "content": "During arts and crafts, the glue bottle cap wasn't screwed on properly — when he presses, a huge blob of white glue squirts onto his hand. It's sticky and gooey and drags in strings. He tries to wipe it on his shirt; now his shirt is dirty too, and his hands are stuck together. The sensation of this sticky, out-of-control mess fills him with extreme discomfort — like being wrapped in a spider's web. He holds his hands up and screams for the teacher, convinced he's caused a catastrophe and ruined everything."
+    },
+    {
+      "mold_id": "basic_l1_024",
+      "title": "The Joke That Isn't Funny",
+      "content": "Telling jokes is popular in the class — mostly silly poop-and-fart punchlines. The child learned one about a 'fart' and eagerly tells it to his seatmate, expecting loud laughter. The seatmate didn't get it and stares blankly at him. The air goes quiet. The child gives an awkward laugh by himself, then pretends to go drink water. He is learning how to be funny — and how to recover from a failed joke."
+    },
+    {
+      "mold_id": "basic_l1_025",
+      "title": "The Vanity of the Performance Costume",
+      "content": "There's a performance for International Children's Day — the teacher has handed out sparkly performance costumes. Even though the fabric is a little scratchy and uncomfortable, the child looks at himself in the mirror wearing the golden dress/cape and feels like he has transformed into a princess/superhero. He doesn't want to take it off — he even wants to wear it home to sleep in. This pursuit of outward glamour is an early sprouting of self-awareness and vanity."
+    },
+    {
+      "mold_id": "basic_l1_026",
+      "title": "The Floor Is Lava",
+      "content": "The living room floor has suddenly become scorching hot 'lava'. The child stands on the sofa and must leap from cushion to coffee table to TV stand — he absolutely cannot touch the floor or he'll be 'burned alive'. He carefully keeps his balance, heart racing, as though he's in real danger. When Mom comes over to tell him to get down, he shouts, 'Don't move! You'll fall in the lava!' He is fully immersed in the survival game he has constructed for himself."
+    },
+    {
+      "mold_id": "basic_l1_027",
+      "title": "The Blanket Fort",
+      "content": "He props a blanket up between two chairs and clips it in place with clothes pegs — an impenetrable 'fortress' is built. The child crawls inside with a flashlight, crackers, and his favorite toys. Inside it's stuffy and dim but utterly safe. This is a territory that belongs only to him — even adults have to knock before entering (even though there's no door). He talks to himself inside, pretending to be commanding a galactic war, or hiding from a chasing monster."
+    },
+    {
+      "mold_id": "basic_l1_028",
+      "title": "Playing Doctor with the Stuffed Bear",
+      "content": "Little Bear is sick — stomachache. The child plays the doctor, hanging a 'stethoscope' (actually earphones) around his neck, using a pencil as a syringe to jab it firmly into Little Bear's bottom. He mimics the tone of a pediatric doctor: 'It won't hurt, it won't hurt — one shot and you'll be all better. Be good and take your medicine.' Then he force-feeds Little Bear the 'medicine' (a LEGO brick). He is re-enacting and processing his own fear and anxiety from doctor's visits through roleplay."
+    },
+    {
+      "mold_id": "basic_l1_029",
+      "title": "The LEGO Tower Collapse",
+      "content": "The LEGO tower built over two hours already stands taller than the child himself. At the very moment of placing the last block at the top, his hand shakes — the balance shifts — and with a crashing sound the tower collapses instantly, pieces scattering everywhere. The child stands frozen, staring at the debris. The overwhelming sense of loss makes him burst into tears in an instant — not just because the tower fell, but because of the helplessness of having all that effort come to nothing at once."
+    },
+    {
+      "mold_id": "basic_l1_030",
+      "title": "The Picasso on the Wall",
+      "content": "The white wall looks so plain — like a giant sheet of drawing paper. The child happens to have a red marker in his hand. He can't resist and draws a circle in the corner; the way the pen glides across the wall feels great. Then lines — then a sun. Just as he's getting into it, he hears Mom's footsteps. He realizes he's made a huge mistake and quickly uses his body to cover the 'masterpiece', heart thumping wildly."
+    },
+    {
+      "mold_id": "basic_l1_031",
+      "title": "The Secret Candy Mission",
+      "content": "The candy jar is on a high shelf, but the child knows where the chair is. He drags a chair over, climbs up, opens the lid, and pops a glittering candy into his mouth. He quickly stuffs the wrapper into the sofa crack. He jumps down and pretends to watch TV, but he can't chew with the candy in his mouth and his cheeks are puffed out. When Mom asks 'What are you eating?', he shakes his head vigorously — and the candy-water drips out of the corner of his mouth."
+    },
+    {
+      "mold_id": "basic_l1_032",
+      "title": "The Bathtub Waves",
+      "content": "The bathtub is full of water, the little rubber duck floating on the surface. The child slaps the water hard, creating a 'tsunami' and watching the rubber duck get capsized. He plunges his head underwater and listens to the gurgling sound below, the world feeling isolated and mysterious. He splashes water out onto the floor with a towel, enjoying this pleasure of rule-breaking water play, refusing to get out even as the water goes cold and his fingers wrinkle like raisins."
+    },
+    {
+      "mold_id": "basic_l1_033",
+      "title": "The TV Remote Control War",
+      "content": "It's cartoon time, but Dad is watching the news. The child stands in front of the TV blocking the screen and protests, 'I want to watch Paw Patrol!' Dad won't hand over the remote. The child pulls out all the stops: fake crying, rolling on the floor, grabbing Dad's arm. This is a contest over who controls family entertainment — a status battle in which the child tests the limits of adult patience."
+    },
+    {
+      "mold_id": "basic_l1_034",
+      "title": "The Delivery Box Transformation",
+      "content": "A big delivery arrived at home. The contents were taken out, leaving behind an enormous cardboard box. To the child, this is a million times more valuable than what was inside. He climbs into the box — it's a tank, a spaceship. He draws instrument panels on it with crayons and demands that Dad seal him inside and push him around. Inside this narrow cardboard space, his imagination reaches its fullest potential."
+    },
+    {
+      "mold_id": "basic_l1_035",
+      "title": "Chasing Shadows",
+      "content": "On an evening walk, the streetlights stretch their shadows long. The child discovers the shadow moves with his every action. He starts frantically stomping on Dad's shadow along the sidewalk, or trying to shake off his own. He makes all sorts of weird poses and watches the shadow turn into a long-legged monster. He is full of curiosity and a desire to conquer this dark companion that always follows him but can never be caught."
+    },
+    {
+      "mold_id": "basic_l1_036",
+      "title": "The Ultimate Hide-and-Seek",
+      "content": "Playing hide-and-seek with Dad. The child hides behind the curtain — his feet are sticking out and his silhouette is completely visible. But he squeezes his eyes shut, firmly convinced that 'if I can't see you, you can't see me.' He listens to Dad dramatically shout, 'Where did the kiddo go? I just can't find them!' He covers his mouth behind the curtain, giggling, his body trembling from holding back laughter, eagerly anticipating the surprise of being 'found'."
+    },
+    {
+      "mold_id": "basic_l1_037",
+      "title": "The Missing Puzzle Piece",
+      "content": "A 50-piece puzzle, worked on all afternoon — almost finished. This has been a tremendous test of the child's focus. But the very last piece in the middle is missing, no matter how hard he looks. He has checked the carpet, the sofa cracks, even the trash can. The anxiety of imperfection drives him crazy. He tries cutting a piece of cardboard with scissors to fill in the gap, but the color is wrong. The sense of incompleteness has ruined the entire afternoon's sense of achievement."
+    },
+    {
+      "mold_id": "basic_l1_038",
+      "title": "Copying Mom's Makeup",
+      "content": "While Mom is away, the child climbs up to the vanity table. He picks up the lipstick and smears it on his mouth just like Mom — but it comes out like a clown face, and he snaps the lipstick off in the process. He applies eyeshadow to his face like finger paints. Looking at his multicolored self in the mirror, he thinks he looks beautiful. Then he hears the key in the front door and realizes this might be a disaster. Guiltily he tries to wipe it away, which only makes it worse."
+    },
+    {
+      "mold_id": "basic_l1_039",
+      "title": "Watering the Plant (Too Much)",
+      "content": "There's a pothos plant in the house. The child decides it's his job to take care of it, so he gets a cup of water and pours it into the plant pot one cup after another. He watches the water overflow from the drainage tray and spread across the floor — and keeps pouring, convinced the plant is 'really thirsty'. He talks to the leaves, hoping it will bloom immediately. This over-enthusiastic caretaking stems from a partial understanding of what living things need, combined with an impatient desire for instant results."
+    },
+    {
+      "mold_id": "basic_l1_040",
+      "title": "The Magic of Magnets",
+      "content": "He discovers that the fridge magnet sticks to the refrigerator and to the security door, but not to the wooden table. The child holds two magnets and experiences the invisible force pushing them apart when opposite poles face each other. He thinks this is magic and tries hard to force the two repelling magnets together, face turning red with effort. He is exploring the invisible physical forces of the world through touch."
+    },
+    {
+      "mold_id": "basic_l1_041",
+      "title": "The Static Electricity Balloon",
+      "content": "Rubbing a balloon on his hair makes the hair stand up and cling to the balloon. The child thinks this is amazing. He runs through the house with the balloon, trying to stick it to the wall, to the cat, to Dad's sweater. Then the balloon suddenly pops with a bang, startling him so badly he plops right down on the floor and starts wailing. Joy and fright switch in an instant."
+    },
+    {
+      "mold_id": "basic_l1_042",
+      "title": "The Other Me in the Mirror",
+      "content": "The child suddenly stands staring at the full-length mirror. He moves — the person in the mirror moves too. He tries to kiss the mirror and feels it cold against his lips. He begins to wonder: is the person in the mirror real? If I leave, will they still be in there? This early exploration of self-awareness fills him with an inexplicable sense of strangeness and curiosity."
+    },
+    {
+      "mold_id": "basic_l1_043",
+      "title": "The Sofa Crevice Treasure",
+      "content": "Reaching a hand into the sofa cushion gap, he finds all kinds of things: toy blocks, coins, leftover cracker crumbs, the sock he lost last time. The child pulls them out one by one like an archaeologist, delighted by every discovery. He doesn't find it dirty — just wonders at this mysterious hidden space in the home. He even wants to stuff his most precious marble inside as a gift to his future self."
+    },
+    {
+      "mold_id": "basic_l1_044",
+      "title": "The Ant on the Floor",
+      "content": "An ant has gotten into the house. The child lies on the floor, eyes a few centimeters from the ground, watching the ant crawl. He uses his finger to set up a roadblock and watches how it navigates around. He feeds the ant a grain of sugar and watches it carry it away. He decides the ant is his pet — until Grandma steps on it and wipes it up with a rag. The child stares in shock at what just happened, confused by the casualness of life and death."
+    },
+    {
+      "mold_id": "basic_l1_045",
+      "title": "Pillow Fight",
+      "content": "A pillow fight with Dad on the bed. The soft pillow doesn't hurt when it hits, but the impact is exciting. The child shrieks while dodging and counterattacking, laughing so hard he can't breathe. The sheets are a mess, and feathers are flying. This is a safe game that allows aggression to be released — he discharges all the energy of the day through laughter and experiences the intimacy of parent-child play."
+    },
+    {
+      "mold_id": "basic_l1_046",
+      "title": "Trying to Help Wash Dishes (Making a Mess)",
+      "content": "Seeing Mom washing dishes, the child drags a stool over and insists on helping. His hands are covered in bubbles and the plate is slippery like a fish. Sure enough, one slips and shatters with a crisp crash. The sound of breaking instantly freezes the child in place. His excitement at hoping to be praised turns to fear. He stands among the shards, too scared to move, waiting for the adult's reaction. The feeling of well-intentioned clumsiness rises up in his heart."
+    },
+    {
+      "mold_id": "basic_l1_047",
+      "title": "Arranging Books Like Dominoes",
+      "content": "He takes all the picture books off the bookshelf and stands them in a long row on the floor. The child holds his breath and carefully places the last few. Then he gently tips the first one over. With a cascading rushing sound, the books fall one by one. The sound and sight of the toppling sequence fills him with ultimate satisfaction. Even though the clean-up will be a pain, that one moment of aesthetic order before the satisfying collapse is irreplaceable."
+    },
+    {
+      "mold_id": "basic_l1_048",
+      "title": "Braiding Dad's Hair",
+      "content": "Dad is napping. The child finds Mom's hair ties. He climbs onto Dad's head and clumsily manages to gather Dad's short hair into several tiny pigtails sticking out in all directions, adding a pink hair clip too. Looking at his masterpiece, he covers his mouth and giggles. This is a gentle deconstruction of and affectionate intrusion upon the paternal authority figure — he eagerly anticipates the hilarious look on Dad's face when he wakes up and looks in the mirror."
+    },
+    {
+      "mold_id": "basic_l1_049",
+      "title": "Talking into the Fan",
+      "content": "On a summer day with the electric fan on, the child makes a long 'Ahhh—' sound into the spinning blades. The fan chops the sound into a wavering robotic vibration. He thinks this is hilarious and keeps changing the pitch of his voice, even singing into it. He is exploring how sound changes physically, feeling like he's gained a superpower to transform his voice."
+    },
+    {
+      "mold_id": "basic_l1_050",
+      "title": "The Drawing in the Trash",
+      "content": "The child discovers that a drawing he made for Mom has been thrown in the trash. Even though it was just a casual scribble, in his mind it was a precious gift. He retrieves it from the trash — it's crinkled and has a cabbage leaf stuck to it. He feels deeply betrayed and unappreciated. He carries the drawing to Mom to question her, eyes glistening with tears. This is the first real blow to his self-esteem."
+    },
+    {
+      "mold_id": "basic_l1_051",
+      "title": "The Bandage on His Knee",
+      "content": "He fell while running, scraping a layer of skin off his knee with a tiny bead of blood. It doesn't really hurt that much, but the moment he sees the blood, the child starts sobbing loudly. The crying stops the instant a bandage with a cartoon character is applied. More than stopping the bleeding, this is a psychological comfort ritual. He will even limp dramatically, showing off his 'medal' to everyone he passes."
+    },
+    {
+      "mold_id": "basic_l1_052",
+      "title": "The Hallucinations of a High Fever",
+      "content": "High fever in the middle of the night — his body is blazing hot and his head feels heavy. The child sees the curtains turning into monsters in his half-awake state, the coat rack turning into a skeleton. He trembles with fear, unable to tell dream from reality. Mom's cool hand is pressed against his forehead; she gives him sweet liquid medicine. In this moment of extreme vulnerability, his dependence on his caregiver peaks, and he regresses to an infant-like state."
+    },
+    {
+      "mold_id": "basic_l1_053",
+      "title": "The Hiccups That Won't Stop",
+      "content": "He ate too fast and the hiccups start. 'Hic, hic' — the sound makes him feel out of control; each spasm is uncomfortable. Adults tell him to drink water, hold his breath, try to scare him. He tries holding his breath, face going red, but when he releases — another loud hiccup. This physiological loss of control makes him feel both amused and agitated, and at some point the hiccupping simply leads to frustrated tears."
+    },
+    {
+      "mold_id": "basic_l1_054",
+      "title": "Not Wanting His Nails Cut",
+      "content": "Mom comes with the nail clippers. He resists fiercely, convinced that nails are part of his body and cutting them will hurt or bleed. He tucks his hands into his sleeves, fists clenched tight. Mom waits for him to get distracted watching TV and then attacks — the sound of a clip makes him jump and he immediately checks to make sure all his fingers are still there. This is an instinctive defense against a perceived invasion of bodily boundaries."
+    },
+    {
+      "mold_id": "basic_l1_055",
+      "title": "The Cross Mark on the Mosquito Bite",
+      "content": "A mosquito bite on his leg itches like crazy. Mom taught him to press a cross shape into the bump with his fingernail to stop the itch. He presses hard, feeling a slight pain take the place of the itch. Looking at the indent left in his skin, he thinks this is some kind of sealing magic. Even though it starts to itch again after a while, he keeps pressing — until the skin breaks. This is the primal impulse to substitute pain for itch."
+    },
+    {
+      "mold_id": "basic_l1_056",
+      "title": "The First Nosebleed",
+      "content": "Playing happily, he suddenly feels something warm in his nose and liquid dripping down. He wipes his hand across his face — it's red all over. The child freezes, convinced that his brains are leaking out or that he is about to die. He tilts his head back, cotton stuffed in his nostrils, on the verge of tears, too afraid to move. Staring at the blood-stained tissue, he develops a deep fear of the fragility of what's inside his body."
+    },
+    {
+      "mold_id": "basic_l1_057",
+      "title": "The Urgent Toilet Dance",
+      "content": "He was having too much fun outside, or couldn't find a bathroom. Suddenly the urge strikes. The child clamps his legs together, shuffling in place, twisting and squirming, trying to use muscle strength to lock it in. His face goes scarlet and sweat breaks out on his forehead; he can't hear a word anyone is saying — all his attention is concentrated on one specific sphincter. This extreme physiological experience fills him with intense anxiety."
+    },
+    {
+      "mold_id": "basic_l1_058",
+      "title": "The Terror of Static Electricity",
+      "content": "In winter, he touches a door handle and gets a sharp zap — his fingertip goes numb. From that moment on, he develops a psychological aversion to all metal objects. He wants to open a door, reaches out, then pulls back, tries wrapping his sleeve around his hand before touching. He is on high alert about this invisible, untouchable 'monster' that bites, even afraid to hold Dad's hand."
+    },
+    {
+      "mold_id": "basic_l1_059",
+      "title": "The Wail of a Haircut",
+      "content": "The hair salon is a torture chamber, the barber is an executioner, the hair cape is a straitjacket. The buzzing of the electric clippers next to his ear sounds as terrifying as a chainsaw. Hair clippings fall inside his collar and itch. The child writhes and wails in the chair, taking two adults to hold him steady enough to finish. Looking at his shorter hair in the mirror, he feels uglied and weakened — and cries sadly for the rest of the afternoon."
+    },
+    {
+      "mold_id": "basic_l1_060",
+      "title": "The Battle of Swallowing Medicine",
+      "content": "He's sick and needs to take a pill. Even though the pill is small, it feels like a rock in his throat and he can't get it down. He drinks all the water, but the pill is still in his mouth, dissolving and spreading bitterness throughout his whole mouth. He retches and spits it out. Mom, expression dark, brings another one. This is a brutal battle between swallowing reflex and bitter taste tolerance, usually ending with the pill crushed and mixed into sugary water."
+    },
+    {
+      "mold_id": "basic_l1_061",
+      "title": "Sudden Tears",
+      "content": "Nothing major has happened — maybe the blocks just won't stack right, or he's a bit tired. The child suddenly feels awful, his mouth droops into an upside-down U, and tears fall without warning. When the adults ask 'What's wrong?', he can't put it into words — he just cries and reaches out for a hug. This is an indescribable emotional breakdown rooted in the child's not-yet-fully-developed emotional regulation system."
+    },
+    {
+      "mold_id": "basic_l1_062",
+      "title": "The Fear of the Toilet Flush",
+      "content": "The toilet flush in the shopping mall is especially loud — like a monster roaring. After using the bathroom, the child pulls up his pants and sprints for the door, absolutely refusing to push the flush button, or pushing it and then screaming and running away with his ears covered. He's convinced the giant swirling vortex will suck him whole. This fear of great noise and the sensation of being engulfed is a nightmare many young children share."
+    },
+    {
+      "mold_id": "basic_l1_063",
+      "title": "The Hangnail",
+      "content": "A hangnail on his finger is bothersome. The child can't resist picking at it — but picks too deep, pulling out a long red line of pain. He immediately regrets it, pressing his finger into his mouth, afraid to take it out. This immediate punishment for impulsive touching gives him a complex love-hate relationship with his own body, and also teaches him the lesson of 'don't pick at your skin'."
+    },
+    {
+      "mold_id": "basic_l1_064",
+      "title": "Pushing from Jealousy",
+      "content": "He sees Mom hugging a relative's child and complimenting how cute that child is. The child's jealousy boils over — he rushes over and shoves the other child aside, shouting 'This is MY Mom!' After doing it he knows he was wrong, but the fury at having his territory invaded made it impossible to control his limbs. He is asserting love's exclusivity through an aggressive act."
+    },
+    {
+      "mold_id": "basic_l1_065",
+      "title": "The Secret Bed-Wetting",
+      "content": "He wakes in the morning to feel something wet and cold underneath him. The child is instantly wide awake, heart full of shame and dread. He doesn't dare wake the adults, tries to use his body heat to dry the sheet, or covers the wet patch with the blanket. He lies on the damp cold sheet pretending to sleep, praying this is a dream, or that the stain will miraculously disappear."
+    },
+    {
+      "mold_id": "basic_l1_066",
+      "title": "Hiding During Thunder",
+      "content": "Outside, a bolt of lightning suddenly flashes, followed by a rumble of thunder. The child lets out a shriek, drops his toys, and dives under the table or into Mom's arms. He thinks the Thunder God is angry — maybe because he didn't listen earlier? He is filled with awe and anthropomorphic imagination about the forces of nature, needing physical shelter to feel safe."
+    },
+    {
+      "mold_id": "basic_l1_067",
+      "title": "The Reaction to Eating Something Spicy",
+      "content": "He accidentally bit into a chili pepper, or the food is too spicy. His mouth is on fire. He opens his mouth wide and gasps, tongue hanging out, running around looking for water. Tears and snot pour down at the same time, face turning crimson. Even after drinking water, the burn continues, and he hops on the spot swearing never to eat anything red again. This is a violent shock to his taste system."
+    },
+    {
+      "mold_id": "basic_l1_068",
+      "title": "The Sit-Down Protest",
+      "content": "Too tired from shopping to take another step. The child squats down, or simply sits on the floor, arms outstretched demanding to be carried. The adult says 'Walk yourself' — and he goes limp like a puddle, too heavy to drag. He is weaponizing the weight of his body and the shame of a public scene to force exhausted parents to give in."
+    },
+    {
+      "mold_id": "basic_l1_069",
+      "title": "Imaginations in the Dark",
+      "content": "After lights-out, the jacket on the chair looks like a crouching person; the shadows of the trees outside look like ghost hands. The child stares wide-eyed, afraid to close them, convinced there's something moving under the bed. He pulls his whole body inside the blanket, even his head, leaving only a tiny hole to breathe through. He weaves terrifying stories in his mind, scaring himself."
+    },
+    {
+      "mold_id": "basic_l1_070",
+      "title": "Dizzy from Spinning",
+      "content": "The child spins around in place — one turn, two turns, ten turns... When he stops, the world is still spinning, the ceiling tilting. He stumbles and collapses onto the sofa, the sensation delightful and strange, giggling uncontrollably. This self-induced dizziness (vestibular stimulation) is a way children play at exploring the limits of their body's sensory experience."
+    },
+    {
+      "mold_id": "basic_l1_071",
+      "title": "The Anger at Being Wrongly Accused",
+      "content": "His little brother fell down on his own — but an adult blames the child for pushing him. The child stamps his feet and shouts 'It wasn't me!' in helpless protest. The injustice of being misunderstood burns like fire. He refuses to apologize, even standing in the corner stubbornly with his chin up through his tears. This is his fierce attachment to truth and justice, and his powerless resistance against an adult authority figure's mistaken judgment."
+    },
+    {
+      "mold_id": "basic_l1_072",
+      "title": "Meat Stuck Between His Teeth",
+      "content": "Meat is stuck between his back teeth — his tongue can feel it but can't dislodge it. The sensation of that foreign body drives him crazy. He shoves his whole hand into his mouth to dig at it, even making his gums bleed. He can't get it out. He's about ready to cry with frustration, continuously jabbing at the spot with his tongue, until an adult finally uses dental floss to resolve it — and the feeling of release is like being reborn."
+    },
+    {
+      "mold_id": "basic_l1_073",
+      "title": "Freezing Up in Front of Strangers",
+      "content": "Unfamiliar guests arrive at home and enthusiastically want to hug him and ask him to recite poetry. The child instantly turns to stone — hiding behind the curtain or creeping along the wall. He stares at the floor and picks his fingers, refusing eye contact, not saying a word no matter how the adults prompt. This isn't rudeness — it's a self-protective mechanism triggered when his social safety distance is breached."
+    },
+    {
+      "mold_id": "basic_l1_074",
+      "title": "Wanting That Balloon",
+      "content": "Cartoon balloons are being sold at the park entrance, floating in the air and shimmering. The child wants one, but the adult won't buy it. He stands in front of the balloon vendor and refuses to move, staring hopefully. As the distance grows, he takes one step and looks back — eyes full of longing and disappointment. The balloon seems to embody all possible happiness, and without it, the entire park has lost its color."
+    },
+    {
+      "mold_id": "basic_l1_075",
+      "title": "The First Lie and the Racing Heart",
+      "content": "He sneaked candy. When Mom asked, he said 'I didn't eat any'. After saying it, his face flushes hot and his heart hammers like a drum. He can't look Mom in the eye, pretending to play with toys, but his ears are pricked up, dreading being found out. The heaviness of carrying this secret makes him deeply uncomfortable — he even wants to confess just to get the relief."
+    },
+    {
+      "mold_id": "basic_l1_076",
+      "title": "The Puddle After Rain",
+      "content": "The ground after rain holds a big puddle. For the child, it is an irresistible temptation. He aims for the center in his rain boots and jumps in with all his might. 'Splash!' — muddy water flies everywhere, speckling his trousers. He feels absolute joy, stomping back and forth in the puddle and watching the ripples. It's only when he remembers he'll get scolded at home that the joy acquires a faint trace of worry."
+    },
+    {
+      "mold_id": "basic_l1_077",
+      "title": "Catching a Pill Bug",
+      "content": "He finds a pill bug (roly-poly) near the flower bed. He gently touches it with his finger — and it immediately rolls into a perfect tiny ball. The child is astonished, rolls it back and forth in his palm. He thinks it's a tiny transforming robot. He puts it in a jar with some leaves, wanting to raise it until it's bigger. This is a direct, hands-on observation of biological defense mechanisms."
+    },
+    {
+      "mold_id": "basic_l1_078",
+      "title": "The Dandelion in Flight",
+      "content": "There's a white dandelion puff by the roadside. The child takes a deep breath, puffs out his cheeks, and blows with all his might. The white seeds fly through the air like tiny parachute soldiers. He chases after them, trying to catch one, but they fly too high. He watches them disappear on the wind, feeling the satisfaction of having sent something to a faraway place."
+    },
+    {
+      "mold_id": "basic_l1_079",
+      "title": "The Leaf Mask",
+      "content": "He picks up a giant sycamore leaf — bigger than his face. He pokes two holes in it for eyes and holds it up over his face, peering at the world through the holes. The world turns green. He suddenly leaps out to scare a passerby, feeling like he has become a forest spirit. The leaf is a medium through which he connects nature and fantasy."
+    },
+    {
+      "mold_id": "basic_l1_080",
+      "title": "The Snail's Trail",
+      "content": "After rain, a snail is slowly crawling up a wall, leaving a glistening track. The child crouches beside it and watches for twenty minutes — watching its antennae extend and retract, watching it inch forward carrying its house. He thinks it's too slow and wants to give it a little push, but is afraid he'll crush it. This slow-paced observation puts him into a state of flow where he loses all track of time."
+    },
+    {
+      "mold_id": "basic_l1_081",
+      "title": "The Disappearing Shadow",
+      "content": "At noon, the child discovers his shadow has disappeared — or shrunk to a dark spot at his feet. He spins around looking for his shadow, confused. He asks why the sun ate his shadow. He has developed a simple, innocent question about astronomical phenomena (the angle of the sun) and tries to use his own logic to explain this optical event."
+    },
+    {
+      "mold_id": "basic_l1_082",
+      "title": "Collecting Rocks",
+      "content": "There are countless rocks on the riverbank, but in the child's eyes each one is different. This one looks like an egg, that one like a cloud, and there's one with a white stripe. He bends down to pick them up tirelessly, pockets stuffed full, can't carry any more in his hands, resorts to bundling them in his shirt. Because he doesn't want to throw any 'gems' away, he falls into a crisis of choice paralysis."
+    },
+    {
+      "mold_id": "basic_l1_083",
+      "title": "The Sensitive Plant",
+      "content": "He gently touches a mimosa plant leaf with his finger, and the leaf immediately folds down and closes. The child finds this endlessly entertaining and pokes every leaf on the entire plant in turn, watching it go bare. After a while the leaves open back up and he pokes them all again. This immediate interactive feedback from a plant makes him feel that plants have feelings and are ticklish."
+    },
+    {
+      "mold_id": "basic_l1_084",
+      "title": "Shouting Across the Valley",
+      "content": "In an open space or valley, the child imitates adults and shouts 'Hello—!' He hears the echo come back and thinks there's an invisible person on the other side copying what he says. He tries to have a conversation with the echo, competing to see whose voice is louder. The echo phenomenon lets him experience the vastness of space and the physical propagation of sound."
+    },
+    {
+      "mold_id": "basic_l1_085",
+      "title": "Footprints in the Snow",
+      "content": "It snowed and the ground is a blank white expanse with no footprints. The child runs into it and looks back at the two neat rows of footprints left behind — a feeling of achievement. He tries to walk back stepping exactly in his footprints, or tramples a circle or a heart in the snow. He is painting on the earth with his body, enjoying the pleasure of disturbing the perfect white surface."
+    },
+    {
+      "mold_id": "basic_l1_086",
+      "title": "The Soap Bubble Rainbow",
+      "content": "He blows a huge soap bubble — in the sunlight its surface swirls with rainbow colors. The child stares mesmerized at those flowing colors. The bubble floats high and then pops. He chases every bubble, trying to catch them in his hand without bursting them. The brief, beautiful existence of bubbles fills him with excitement and wistfulness; he is learning to calibrate the lightness of touch."
+    },
+    {
+      "mold_id": "basic_l1_087",
+      "title": "The Fascination of Excavators",
+      "content": "A construction crew is digging on the roadside. The child stands outside the barrier and stares fixedly at the excavator bucket going up and down, watching for half an hour. He is in awe of this enormous mechanical power. He imitates the excavator's sound — 'rumble rumble' — and mimics the bucket action with his arm. In his eyes, excavators are cooler than Transformers."
+    },
+    {
+      "mold_id": "basic_l1_088",
+      "title": "The Anticipation of Growing a Bean",
+      "content": "He buries a mung bean in the soil and waters it. From that moment on, the child goes to check every ten minutes to see if it has sprouted yet. He even wants to dig up the soil to look. The next morning, seeing the tiny green sprout poking up, he wakes the whole family with his excitement. He is filled with wonder at the birth of life, and equally lacking in the patience to wait for it."
+    },
+    {
+      "mold_id": "basic_l1_089",
+      "title": "The Shapes in the Clouds",
+      "content": "Lying on the grass looking at the clouds. The child points at one and says 'That's cotton candy!', then at another and says 'That's a big dinosaur!' The wind blows and the clouds change shape; the dinosaur becomes a car. He is playing a game of visual association, projecting abstract natural phenomena onto the familiar objects of his cognitive world."
+    },
+    {
+      "mold_id": "basic_l1_090",
+      "title": "Fireflies on a Summer Night",
+      "content": "On a summer night in the countryside, he sees fireflies — little green lights blinking. The child can't believe a bug's bottom can glow. He runs after the points of light, wanting to catch one in a jar as a lantern. When a firefly lands on his hand and glows, he holds his breath, scared of blowing it away. This is nature's vivid lesson to him: bioluminescence."
+    },
+    {
+      "mold_id": "basic_l1_091",
+      "title": "The Scratchy Pajama Tag",
+      "content": "He's just put on his pajamas — the tag at the collar is a bit scratchy on his neck. The child wriggles and squirms, finding the tag as irritating as a hedgehog poking him. He demands Mom cut it off. Mom cuts it, but he still feels the scratch (psychosomatic). He keeps pulling at his collar until the skin turns red. Children in a sensory-sensitive period have extremely high requirements for the comfort of clothing worn against their skin."
+    },
+    {
+      "mold_id": "basic_l1_092",
+      "title": "The Under-the-Bed Inspection",
+      "content": "Before sleep, he must bend down and inspect under the bed for monsters. This has become a ritual. After confirming it's only slippers and dust, he also must arrange the slippers with toes pointing outward (to prevent monsters from wearing them). Only after doing all this can the child get into bed in peace. He is controlling his fear of the unknown through ritualized behavior."
+    },
+    {
+      "mold_id": "basic_l1_093",
+      "title": "The Smell of the Comfort Blanket",
+      "content": "The child has a worn-out comfort blanket, pilled from use and smelling faintly of drool. Adults think it's dirty and want to wash it. The child absolutely refuses. He must hold that specific corner, smell that familiar scent, or he can't fall asleep. That blanket is the physical embodiment of his sense of security — once washed clean, it 'loses its smell' and no longer feels safe."
+    },
+    {
+      "mold_id": "basic_l1_094",
+      "title": "The Picture Book That Can't End",
+      "content": "Mom is reading 'Goodnight Moon'. She reaches the last page — the child presses his hand on it and won't let it close. He points at a corner of the picture and asks 'What's that?' — asks 'Where did the mouse go?' — trying to extract a plot that isn't there. He is using curiosity as an excuse to delay the moment of sleep, savoring the warmth of shared reading time together."
+    },
+    {
+      "mold_id": "basic_l1_095",
+      "title": "The Glowing Point in the Dark",
+      "content": "After lights out, the indicator light on the air conditioner glows a ghostly green in the darkness. The child stares at the point of light, convinced it looks like a monster's eye. He covers his eyes with his hand, but can't resist peeking through his fingers. He demands Mom drape a piece of clothing over the light. In the dark, the smallest visual stimulus is amplified infinitely into a source of fear."
+    },
+    {
+      "mold_id": "basic_l1_096",
+      "title": "Flying in a Dream",
+      "content": "The child has fallen asleep, his eyeballs moving rapidly under closed lids. In the dream he discovers that if he just kicks his legs he can fly — over the rooftop of the preschool, over the treetops. The feeling of wind on his face is completely real. He laughs aloud in his sleep, his arms and legs waving on the bed for a moment, kicking one corner of the blanket loose."
+    },
+    {
+      "mold_id": "basic_l1_097",
+      "title": "The Sound of Grinding Teeth",
+      "content": "In the deep of night, the child produces a creaking, grinding sound. His jaw works hard in his sleep — maybe he's chewing something tough in his dream, maybe he's angry about something. This is an unconscious physiological activity, but in the quiet of the night it sounds especially loud, hinting at the residue of the day's emotions still active during sleep."
+    },
+    {
+      "mold_id": "basic_l1_098",
+      "title": "Crying in His Sleep",
+      "content": "Without waking, he suddenly starts crying loudly with eyes closed, limbs thrashing. Night terrors. No matter how adults try to soothe or call his name, he can't hear them — immersed in a terrifying dream hallucination. After ten minutes, he suddenly goes quiet, rolls over, and goes back to sleep as though nothing happened. He won't remember any of it in the morning. Only exhausted adults are left behind."
+    },
+    {
+      "mold_id": "basic_l1_099",
+      "title": "The Early Bird",
+      "content": "Saturday morning — no preschool. Adults want to sleep in. But the child is up at 6 AM, bursting with energy. He climbs into the parents' big bed, pokes his finger into Dad's nostril, or bounces around on the bed. He genuinely cannot understand why adults won't get up when the sun is already out. As far as he's concerned, a new day has started and playing must begin immediately."
+    },
+    {
+      "mold_id": "basic_l1_100",
+      "title": "The Sparks in the Blanket",
+      "content": "On a dry winter night, taking off his fleece pajamas under the covers makes a crackling sound — and he can see tiny blue sparks. The child thinks lightning is hiding in his bed. He rubs the fabric again and again to make more sparks, feeling like he's doing magic. He is equal parts scared and fascinated by this tiny physical phenomenon, hiding under the covers watching a private fireworks show."
+    }
+  ]
+}

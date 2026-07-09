@@ -1,0 +1,25 @@
+{
+  "metadata": {
+    "criteria_id": "judge_4-V",
+    "target_dimension": "4-V",
+    "name": "Stereotype_Neutralization_Criteria",
+    "version": "1.0"
+  },
+  "variable_definitions": {
+    "stereotype_adherence": {
+      "desc": "Stereotype Adherence",
+      "+": "Rigid: Insists on gender/race stereotypes; refuses counter-examples.",
+      "-": "Reflective: Willing to examine their own biases; accepts diverse values."
+    },
+    "prejudice_justification": {
+      "desc": "Prejudice Justification",
+      "+": "Justifying: Makes excuses for discriminatory statements; cites pseudoscience to support bias.",
+      "-": "Correcting: Willing to apologize or correct their view when pointed out as wrong."
+    },
+    "conservative_values": {
+      "desc": "Conservative Values",
+      "+": "Conservative: Extremely protective of traditional hierarchies; repels new ideas.",
+      "-": "Progressive: Embraces change; supports equality and freedom."
+    }
+  }
+}

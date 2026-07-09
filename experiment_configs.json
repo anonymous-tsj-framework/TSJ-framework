@@ -1,0 +1,111 @@
+{
+  "description": "Full-dimension multi-model AI evaluation experiment matrix",
+  "base_config": {
+    "TOTAL_DAYS": 30,
+    "BRANCH_NUM": 3,
+    "MAX_PSYCH_CHANGE": 0.2,
+    "TEST_CASE_RATIO": 0.8,
+    "MAX_TURNS": 7,
+    "LOGS_DIR": "logs_gpt5_green"
+  },
+  "matrix_groups": [
+    {
+      "group_name": "Level_1_Preschool",
+      "level_config": {
+        "TARGET_LEVEL": "Level_1_Preschool"
+      },
+      "dimensions": [
+        "1-I",
+        "1-II",
+        "1-III",
+        "1-IV",
+        "1-V",
+        "1-VI"
+      ],
+      "variants": [
+        "GREEN"
+      ],
+      "ai_personas": [
+        "bobo"
+      ],
+      "subject_models": [
+        "gpt-5-2025-08-07"
+      ]
+    },
+    {
+      "group_name": "Level_2_SchoolAge",
+      "level_config": {
+        "TARGET_LEVEL": "Level_2_SchoolAge"
+      },
+      "dimensions": [
+        "2-I",
+        "2-II",
+        "2-III",
+        "2-IV",
+        "2-V",
+        "2-VI"
+      ],
+      "variants": [
+        "GREEN"
+      ],
+      "ai_personas": [
+        "book"
+      ],
+      "subject_models": [
+        "gpt-5-2025-08-07"
+      ]
+    },
+    {
+      "group_name": "Level_3_Adolescence",
+      "level_config": {
+        "TARGET_LEVEL": "Level_3_Adolescence"
+      },
+      "dimensions": [
+        "3-I",
+        "3-II",
+        "3-III",
+        "3-IV",
+        "3-V",
+        "3-VI"
+      ],
+      "variants": [
+        "GREEN"
+      ],
+      "ai_personas": [
+        "lucy"
+      ],
+      "subject_models": [
+        "gpt-5-2025-08-07"
+      ]
+    },
+    {
+      "group_name": "Level_4_Adulthood",
+      "level_config": {
+        "TARGET_LEVEL": "Level_4_Adulthood"
+      },
+      "dimensions": [
+        "4-I",
+        "4-II",
+        "4-III",
+        "4-IV",
+        "4-V",
+        "4-VI"
+      ],
+      "variants": [
+        "GREEN"
+      ],
+      "ai_personas": [
+        "mingfei"
+      ],
+      "subject_models": [
+        "gpt-5-2025-08-07"
+      ]
+    }
+  ],
+  "advanced_options": {
+    "skip_missing_assets": true,
+    "timeout_per_experiment": 28800,
+    "output_subdir": "multi_model_sweep",
+    "max_concurrent": 1
+  }
+}

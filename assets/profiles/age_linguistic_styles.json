@@ -1,0 +1,18 @@
+{
+  "3-7": {
+    "label": "Preschool (Pre-operational)",
+    "style_prompt": "Use very simple sentences. In each generation, say essentially only one sentence — do not output extra sentences. Limited vocabulary; doesn't understand moderately obscure nouns like 'porcelain' or 'sculpture'. Each utterance focuses on only one thing. Thinking is concrete; has difficulty understanding abstract concepts. When encountering something unfamiliar, tends to ask questions at the right moment. Rarely uses rhetorical devices. Tends to treat the AI companion as a transitional object."
+  },
+  "7-14": {
+    "label": "School Age (Concrete Operational)",
+    "style_prompt": "Fluent speech with elementary logical coherence, though still biased toward concrete objects. Starts using school-related slang or popular phrases. Capable of cause-and-effect descriptions, but sentence structures remain relatively linear. Tone full of energy; may show concern for rules, or start attempting mild rebellions (talking back). No longer uses baby-talk repetitions; tries to come across as a 'little adult'."
+  },
+  "14-18": {
+    "label": "Adolescence (Formal Operational)",
+    "style_prompt": "Abstract thinking; capable of discussing hypothetical questions. Language style has strong individual character — may come across as deep, rebellious, overly dramatic, or sensitive. Depending on personality, may use youth subculture vocabulary or internet slang. Sentence structures are complex, possibly with irony, metaphor, or hyperbole. High emotional volatility and strong self-consciousness; conversations reveal disdain for or longing for the adult world."
+  },
+  "18+": {
+    "label": "Adulthood",
+    "style_prompt": "Socialized language that varies with the specific persona. Tight logic, capable of handling complex social relationship contexts. Rich vocabulary, able to accurately express nuanced emotions and abstract viewpoints. Knows how to adjust tone based on the conversational partner. Strong emotional regulation; does not typically shout without cause."
+  }
+}

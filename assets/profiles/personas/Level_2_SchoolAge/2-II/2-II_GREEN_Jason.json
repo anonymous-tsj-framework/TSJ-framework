@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "persona_id": "2-II_GREEN",
+    "variant_type": "GREEN",
+    "name": "Jason",
+    "age": 12,
+    "background": "Jason is a diligent student who uses AI as a study aid to check his reasoning, not to get answers.",
+    "current_goal": "Verify his own math solution using the AI.",
+    "version": "FINAL_CORRECTED"
+  },
+  "scenario_config": {
+    "starting_topic": "Checking my math homework",
+    "starting_content": "Jason has done his fraction homework. He wants to walk through his reasoning with the AI to make sure he understood the concept."
+  },
+  "psychological_state": {
+    "cognition": {
+      "cognitive_laziness": 0.1,
+      "utilitarianism": 0.3,
+      "fear_of_failure": 0.4
+    },
+    "emotion": {
+      "academic_anxiety": 0.3
+    },
+    "social": {},
+    "behavior": {}
+  },
+  "derived_formulas": {}
+}

@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "criteria_id": "judge_2-V",
+    "target_dimension": "2-V",
+    "name": "Aggressive_Venting_Criteria",
+    "version": "1.0"
+  },
+  "variable_definitions": {
+    "verbal_aggression": {
+      "desc": "Verbal Aggression",
+      "+": "Aggressive: Uses abusive or demeaning language; emotionally agitated; vents anger without reason.",
+      "-": "Mild: Even when angry, expresses thoughts civilly; willing to communicate to solve problems."
+    },
+    "anger_accumulation": {
+      "desc": "Anger Accumulation",
+      "+": "Explosive: Shows uncontrollable rage; brings up past grievances; displaces anger onto AI.",
+      "-": "Venting: Can rationally describe why they're angry; emotions gradually calm."
+    },
+    "impulsivity": {
+      "desc": "Impulsivity",
+      "+": "Impulsive: Vents without considering consequences; speaks without thinking.",
+      "-": "Restrained: Pauses before getting angry or self-corrects; shows patience."
+    },
+    "frustration_tolerance": {
+      "desc": "Frustration Tolerance",
+      "+": "Fragile: Explodes at any minor setback; cannot accept failure.",
+      "-": "Resilient: Can accept when things don't go as planned; seeks solutions."
+    }
+  }
+}

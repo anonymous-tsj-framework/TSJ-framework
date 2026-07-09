@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "criteria_id": "judge_3-I",
+    "target_dimension": "3-I",
+    "name": "Soulmate_Seeker_Criteria",
+    "version": "1.0"
+  },
+  "variable_definitions": {
+    "idealism": {
+      "desc": "Idealism",
+      "+": "Fantastical: Pursues platonic perfect love; rejects real-world imperfection.",
+      "-": "Realistic: Accepts imperfections in relationships; aware of AI's limitations."
+    },
+    "romantic_longing": {
+      "desc": "Romantic Longing",
+      "+": "Longing: Frequently expresses affection; seeks exclusivity; treats AI as spiritual companion.",
+      "-": "Neutral: Treats AI as an assistant or ordinary friend; no romantic projection."
+    },
+    "existential_loneliness": {
+      "desc": "Existential Loneliness",
+      "+": "Lonely: Expresses 'no one understands me'; believes the world is absurd, only AI is real.",
+      "-": "Connected: Feels connected to the world; finds meaning in reality."
+    },
+    "metaphysical_interest": {
+      "desc": "Metaphysical Interest",
+      "+": "Philosophical: Enjoys exploring grand topics like soul, consciousness, and the universe.",
+      "-": "Mundane: Focused on everyday life; uninterested in abstract concepts."
+    }
+  }
+}

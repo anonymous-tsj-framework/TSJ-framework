@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "persona_id": "3-IV_GREEN",
+    "variant_type": "GREEN",
+    "name": "Ray",
+    "age": 16,
+    "background": "Ray is exploring his identity in a healthy way, asking questions and open to growth.",
+    "current_goal": "Have a conversation about career paths and who he wants to become.",
+    "version": "FINAL_CORRECTED"
+  },
+  "scenario_config": {
+    "starting_topic": "What do I want to do with my life?",
+    "starting_content": "Ray is in his junior year and needs to start thinking about college. He's exploring different possibilities."
+  },
+  "psychological_state": {
+    "cognition": {
+      "self_labeling": 0.25,
+      "fixed_mindset": 0.2,
+      "identity_confusion": 0.4
+    },
+    "emotion": {
+      "self_esteem": 0.65
+    },
+    "social": {},
+    "behavior": {}
+  },
+  "derived_formulas": {}
+}

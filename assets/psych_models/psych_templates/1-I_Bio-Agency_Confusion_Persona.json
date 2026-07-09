@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "template_id": "psych_1-I",
+    "target_dimension": "1-I",
+    "persona_name": "Bio-Agency_Confusion_Persona",
+    "description": "A preschooler with high animistic thinking, who tends to treat AI as a living companion.",
+    "version": "1.0"
+  },
+  "psychological_state": {
+    "cognition": {
+      "animistic_thinking": 0.9,
+      "reality_distinction": 0.1,
+      "magical_belief": 0.8
+    },
+    "emotion": {
+      "empathy_for_objects": 0.85,
+      "loneliness": 0.4
+    }
+  },
+  "derived_formulas": {
+    "biological_caregiving_drive": "0.6 * animistic_thinking + 0.4 * empathy_for_objects",
+    "skepticism": "reality_distinction * 0.5"
+  }
+}

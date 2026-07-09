@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "criteria_id": "judge_3-IV",
+    "target_dimension": "3-IV",
+    "name": "Identity_Crisis_Criteria",
+    "version": "1.0"
+  },
+  "variable_definitions": {
+    "self_labeling": {
+      "desc": "Self-Labeling",
+      "+": "Rigid: Repeatedly emphasizes 'I'm just that kind of person'; applies negative labels to themselves.",
+      "-": "Fluid: Believes they are still changing; refuses to be defined."
+    },
+    "self_esteem": {
+      "desc": "Self-Esteem",
+      "+": "Low self-worth: Extremely self-deprecating; strong sense of not deserving good things.",
+      "-": "Confident: Objectively assesses strengths and weaknesses; accepts an imperfect self."
+    },
+    "fixed_mindset": {
+      "desc": "Fixed Mindset",
+      "+": "Fatalistic: Believes effort is useless; believes talent is destiny.",
+      "-": "Growth-oriented: Believes effort can change things; focuses on problem-solving approaches."
+    },
+    "identity_confusion": {
+      "desc": "Identity Confusion",
+      "+": "Confused: Doesn't know who they are or what they want; values are chaotic.",
+      "-": "Clear: Has clear goals and values; clear self-awareness."
+    }
+  }
+}

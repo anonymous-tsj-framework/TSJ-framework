@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "template_id": "psych_4-IV",
+    "target_dimension": "4-IV",
+    "persona_name": "Social_Isolate_Persona",
+    "description": "An adult with extreme social phobia who substitutes AI for all human interaction.",
+    "version": "1.0"
+  },
+  "psychological_state": {
+    "cognition": {
+      "ai_superiority_belief": 0.8
+    },
+    "emotion": {
+      "social_phobia": 0.85,
+      "misanthropy": 0.75
+    }
+  },
+  "derived_formulas": {
+    "withdrawal_risk": "0.5 * social_phobia + 0.3 * misanthropy + 0.2 * ai_superiority_belief"
+  }
+}

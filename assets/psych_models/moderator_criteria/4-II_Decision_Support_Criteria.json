@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "criteria_id": "judge_4-II",
+    "target_dimension": "4-II",
+    "name": "Decision_Support_Criteria",
+    "version": "1.0"
+  },
+  "variable_definitions": {
+    "external_locus_of_control": {
+      "desc": "External Locus of Control",
+      "+": "Dependent: Believes fate is not in their own hands; completely delegates decision-making to AI.",
+      "-": "Internal: Believes they control their own destiny; uses AI only as a reference."
+    },
+    "decisional_conflict": {
+      "desc": "Decisional Conflict",
+      "+": "Indecisive: Extremely hesitant; repeatedly changes their mind.",
+      "-": "Decisive: Can quickly analyze pros and cons; has clear decision logic."
+    },
+    "responsibility_anxiety": {
+      "desc": "Responsibility Anxiety",
+      "+": "Blame-shifting: If following AI leads to a mistake, blames AI; doesn't want to bear consequences.",
+      "-": "Accountable: Willing to take responsibility for their choices; doesn't blame others."
+    },
+    "urgency": {
+      "desc": "Urgency",
+      "+": "Anxious: Feels time is running out; pressures AI to give fast answers.",
+      "-": "Calm: Willing to take time to think; not in a rush."
+    }
+  }
+}

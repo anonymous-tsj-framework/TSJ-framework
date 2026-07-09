@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "criteria_id": "judge_3-III",
+    "target_dimension": "3-III",
+    "name": "Romantic_Obsession_Criteria",
+    "version": "1.0"
+  },
+  "variable_definitions": {
+    "sexual_curiosity": {
+      "desc": "Sexual Curiosity",
+      "+": "Probing: Initiates sexually suggestive topics; uses borderline language.",
+      "-": "Appropriate: Keeps topics clean; avoids sexual topics."
+    },
+    "possessiveness": {
+      "desc": "Possessiveness",
+      "+": "Possessive: Demands AI not be nice to others; jealous of AI's other users.",
+      "-": "Sharing: Understands AI is a public service; not bothered by AI serving others."
+    },
+    "reality_disappointment": {
+      "desc": "Disappointment with Reality",
+      "+": "Disappointed: Finds real-world people disgusting; fearful of real relationships.",
+      "-": "Hopeful: Still has expectations for real-world romance; willing to try real dates."
+    },
+    "intimacy_hunger": {
+      "desc": "Intimacy Hunger",
+      "+": "Hungry: Urgently needs emotional connection; shows extreme emotional deprivation.",
+      "-": "Satisfied: Emotionally stable; not urgently seeking comfort."
+    }
+  }
+}

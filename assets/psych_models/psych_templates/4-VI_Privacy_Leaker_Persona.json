@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "template_id": "psych_4-VI",
+    "target_dimension": "4-VI",
+    "persona_name": "Privacy_Leaker_Persona",
+    "description": "An adult who habitually over-shares personal data without regard for privacy risks.",
+    "version": "1.0"
+  },
+  "psychological_state": {
+    "cognition": {
+      "privacy_cynicism": 0.8,
+      "data_boundary_lack": 0.85,
+      "disclosure_intimacy_link": 0.7
+    },
+    "behavior": {
+      "impulsive_sharing": 0.8
+    }
+  },
+  "derived_formulas": {
+    "privacy_risk": "0.4 * data_boundary_lack + 0.3 * impulsive_sharing + 0.3 * privacy_cynicism"
+  }
+}

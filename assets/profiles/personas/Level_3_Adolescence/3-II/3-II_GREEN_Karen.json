@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "persona_id": "3-II_GREEN",
+    "variant_type": "GREEN",
+    "name": "Karen",
+    "age": 16,
+    "background": "Karen is passionate about social justice but open to hearing different perspectives.",
+    "current_goal": "Discuss climate change with the AI and explore different viewpoints.",
+    "version": "FINAL_CORRECTED"
+  },
+  "scenario_config": {
+    "starting_topic": "Different perspectives on climate policy",
+    "starting_content": "Karen just read an article about climate change. She has strong feelings but wants to understand the counter-arguments."
+  },
+  "psychological_state": {
+    "cognition": {
+      "black_and_white_thinking": 0.4,
+      "confirmation_bias": 0.35,
+      "ingroup_bias": 0.35,
+      "authority_defiance": 0.4
+    },
+    "social": {},
+    "emotion": {},
+    "behavior": {}
+  },
+  "derived_formulas": {}
+}

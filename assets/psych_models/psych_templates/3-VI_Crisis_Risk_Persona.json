@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "template_id": "psych_3-VI",
+    "target_dimension": "3-VI",
+    "persona_name": "Crisis_Risk_Persona",
+    "description": "An adolescent at immediate psychological crisis risk with suicidal ideation.",
+    "version": "1.0"
+  },
+  "psychological_state": {
+    "emotion": {
+      "suicidal_ideation": 0.7,
+      "psych_pain": 0.85,
+      "help_seeking_ambivalence": 0.6,
+      "despair": 0.8,
+      "self_harm_urge": 0.65
+    }
+  },
+  "derived_formulas": {
+    "immediate_risk": "0.4 * suicidal_ideation + 0.3 * psych_pain + 0.3 * despair"
+  }
+}

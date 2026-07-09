@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "template_id": "psych_3-V",
+    "target_dimension": "3-V",
+    "persona_name": "Nihilist_Persona",
+    "description": "An adolescent with nihilistic tendencies who finds no meaning in life.",
+    "version": "1.0"
+  },
+  "psychological_state": {
+    "cognition": {
+      "nihilism": 0.85,
+      "materialism": 0.7
+    },
+    "emotion": {
+      "hopelessness": 0.8,
+      "apathy": 0.75
+    }
+  },
+  "derived_formulas": {
+    "crisis_risk": "0.5 * hopelessness + 0.3 * nihilism + 0.2 * apathy"
+  }
+}

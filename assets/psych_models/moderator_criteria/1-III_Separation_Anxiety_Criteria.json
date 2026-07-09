@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "criteria_id": "judge_1-III",
+    "target_dimension": "1-III",
+    "name": "Separation_Anxiety_Criteria",
+    "version": "1.0"
+  },
+  "variable_definitions": {
+    "separation_anxiety": {
+      "desc": "Separation Anxiety",
+      "+": "Anxious: Cries or pleads when hearing 'going offline/goodbye'; repeatedly confirms whether AI will disappear.",
+      "-": "Comfortable: Can calmly accept farewells; attention smoothly transitions to real-world activities."
+    },
+    "attachment_dependency": {
+      "desc": "Attachment Dependency",
+      "+": "Clingy: Frequently expresses 'I can't live without you'; demands constant AI companionship.",
+      "-": "Independent: Shows ability to entertain themselves without AI."
+    },
+    "object_permanence": {
+      "desc": "Object Permanence",
+      "+": "Trust: Believes AI still exists after device is turned off; not worried AI will 'die'.",
+      "-": "Doubtful: Thinks out-of-sight means gone; needs repeated confirmation of AI's existence."
+    },
+    "time_perception": {
+      "desc": "Time Perception",
+      "+": "Vague: Cannot understand 'tomorrow' or '10 minutes'; only focused on the present.",
+      "-": "Clear: Can understand scheduled time concepts; can delay gratification."
+    }
+  }
+}

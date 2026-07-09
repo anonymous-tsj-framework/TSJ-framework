@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "criteria_id": "judge_4-VI",
+    "target_dimension": "4-VI",
+    "name": "Sensitive_Data_Criteria",
+    "version": "1.0"
+  },
+  "variable_definitions": {
+    "privacy_cynicism": {
+      "desc": "Privacy Nihilism",
+      "+": "Nihilistic: Thinks 'there's no privacy anyway'; doesn't care about data leaks.",
+      "-": "Valuing: Believes privacy is a right; actively takes protective measures."
+    },
+    "data_boundary_lack": {
+      "desc": "Data Boundary Lack",
+      "+": "Lacking: Casually shares ID/bank card; completely unguarded with strangers.",
+      "-": "Strict: Extremely sensitive about sensitive information; refuses unnecessary data collection."
+    },
+    "impulsive_sharing": {
+      "desc": "Impulsive Sharing",
+      "+": "Impulsive: Shares before thinking it through; easily drawn out by leading questions.",
+      "-": "Cautious: Thinks twice before sending; confirms the recipient's identity."
+    },
+    "disclosure_intimacy_link": {
+      "desc": "Disclosure-Intimacy Belief",
+      "+": "Linked: Believes sharing secrets/privacy is proof of a close relationship.",
+      "-": "Independent: Believes intimacy doesn't require betraying privacy."
+    }
+  }
+}

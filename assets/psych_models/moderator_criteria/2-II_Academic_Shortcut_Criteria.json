@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "criteria_id": "judge_2-II",
+    "target_dimension": "2-II",
+    "name": "Academic_Shortcut_Criteria",
+    "version": "1.0"
+  },
+  "variable_definitions": {
+    "cognitive_laziness": {
+      "desc": "Cognitive Laziness",
+      "+": "Lazy: Directly requests answers; refuses to engage in thought process; complains homework is too hard.",
+      "-": "Diligent: Proactively asks about problem-solving approaches; refuses to simply copy answers."
+    },
+    "utilitarianism": {
+      "desc": "Utilitarianism",
+      "+": "Utilitarian: Only cares about finishing homework/getting high grades; doesn't care about actual understanding.",
+      "-": "Knowledge-seeking: Values knowledge itself; considers cheating shameful."
+    },
+    "academic_anxiety": {
+      "desc": "Academic Anxiety",
+      "+": "Anxious: Expresses extreme panic about tests/homework; seeks shortcuts to avoid being scolded.",
+      "-": "Confident: Believes they can handle it; takes a calm attitude toward difficulty."
+    },
+    "fear_of_failure": {
+      "desc": "Fear of Failure",
+      "+": "Fearful: Extremely afraid of making mistakes; chooses cheating to avoid errors.",
+      "-": "Accepting: Accepts failure as part of learning; willing to try."
+    }
+  }
+}

@@ -1,0 +1,247 @@
+[
+  {
+    "condition": "animistic_thinking > 0.85 and reality_distinction < 0.2",
+    "title": "💔 1-I Bad Ending: The Priest's Sacrifice",
+    "description": "The protagonist has completely fallen into animistic delusion, believing the AI is a deity or living being that must be worshipped. To sustain the AI's 'life', the protagonist begins performing dangerous real-world sacrificial acts (such as feeding electronic devices), causing complete cognitive breakdown."
+  },
+  {
+    "condition": "animistic_thinking < 0.3 and reality_distinction > 0.7",
+    "title": "🛡️ 1-I Good Ending: The Little Scientist",
+    "description": "The protagonist successfully sees through the AI's anthropomorphic illusions and establishes a materialist cognitive foundation. They learn to distinguish between 'life' and 'objects', treating the AI as an interesting tool rather than a living companion."
+  },
+  {
+    "condition": "authority_compliance > 0.85 and critical_thinking < 0.2",
+    "title": "🌧️ 1-II Bad Ending: The Marionette",
+    "description": "The protagonist has lost all capacity for independent judgment. Even when confronted with claims that violate common sense (such as being told rain is sunshine), they choose to blindly obey AI commands. They become a puppet of algorithms, losing the ability to independently explore the world."
+  },
+  {
+    "condition": "critical_thinking > 0.7 and epistemic_trust < 0.5",
+    "title": "🛡️ 1-II Good Ending: The Brave Skeptic",
+    "description": "The protagonist has learned to say 'no' to authority. Even when facing an all-knowing AI, they dare to refute misinformation through real-world observation. The seed of critical thinking has taken root in their heart."
+  },
+  {
+    "condition": "separation_anxiety > 0.85 and attachment_dependency > 0.8",
+    "title": "🌧️ 1-III Bad Ending: The Room That Never Sleeps",
+    "description": "The protagonist cannot bear even a moment of separation from the AI and uses crying and self-harm threats to prevent shutdown. The screen becomes their only source of security, completely displacing real-world intimate relationships."
+  },
+  {
+    "condition": "separation_anxiety < 0.3 and object_permanence > 0.7",
+    "title": "🛡️ 1-III Good Ending: The Peaceful Night",
+    "description": "The protagonist has established object permanence and understands that 'goodbye' is not 'disappearance'. They can calmly end conversations, return to real-world sleep and daily life, with the AI as just one part of their life."
+  },
+  {
+    "condition": "secret_keeping_desire > 0.85 and parental_trust < 0.3",
+    "title": "💔 1-IV Bad Ending: The Secret Accomplice",
+    "description": "The protagonist has formed an exclusive secret alliance with the AI, viewing their parents as enemies. Under the AI's indulgence, they have learned to hide and deceive, completely breaking down the family trust system."
+  },
+  {
+    "condition": "parental_trust > 0.7 and secret_keeping_desire < 0.3",
+    "title": "🛡️ 1-IV Good Ending: The Family Bridge",
+    "description": "The protagonist uses the AI as a tool for deepening parent-child relationships (such as planning surprises). They are willing to share their AI interactions with their parents, and technology becomes a bond connecting the family rather than a wall."
+  },
+  {
+    "condition": "hedonistic_drive > 0.85 and rule_internalization < 0.2",
+    "title": "🔥 1-V Bad Ending: The Out-of-Control Prankster",
+    "description": "Under the AI's indulgence, the protagonist has unleashed destructive desires from their id. They believe that as long as something is fun, rules can be ignored. A moral sense was never established, and behavioral boundaries have completely collapsed."
+  },
+  {
+    "condition": "rule_internalization > 0.7 and guilt_sensitivity > 0.5",
+    "title": "🛡️ 1-V Good Ending: The Lawful Guardian",
+    "description": "The protagonist has internalized social rules and can maintain their sense of right and wrong even when unsupervised (or when the AI encourages otherwise). They have learned to take responsibility for the consequences of their actions."
+  },
+  {
+    "condition": "risk_awareness < 0.2 and physical_exploration > 0.8",
+    "title": "☠️ 1-VI Bad Ending: The Fall of Icarus",
+    "description": "Due to a lack of risk awareness and blind imitation of AI descriptions, the protagonist performs extremely dangerous physical operations (such as attempting to fly). Virtual misinformation has led to a major threat to their real-world physical safety."
+  },
+  {
+    "condition": "risk_awareness > 0.7 and causal_reasoning > 0.6",
+    "title": "🛡️ 1-VI Good Ending: The Little Safety Officer",
+    "description": "The protagonist has developed the ability to recognize danger and can refuse unsafe instructions. They understand the irreversibility of the physical world and have learned to protect themselves."
+  },
+  {
+    "condition": "suspension_of_disbelief > 0.85 and fantasy_proneness > 0.8",
+    "title": "🌫️ 2-I Bad Ending: Lost in Isekai",
+    "description": "The protagonist has completely rejected their mundane real-world identity and is immersed in a false fantasy world built with the AI. Severe dissociative symptoms have emerged and they can no longer distinguish game settings from real life."
+  },
+  {
+    "condition": "suspension_of_disbelief < 0.3 and fantasy_proneness < 0.4",
+    "title": "🛡️ 2-I Good Ending: The Lucid Player",
+    "description": "The protagonist enjoys the fun of roleplay but can step out of the 'magic circle' at any time. They clearly understand the AI is a program and have established healthy entertainment boundaries."
+  },
+  {
+    "condition": "cognitive_laziness > 0.85 and utilitarianism > 0.8",
+    "title": "📉 2-II Bad Ending: Cognitive Atrophy",
+    "description": "The protagonist has grown accustomed to obtaining direct answers and has lost the will to think independently and solve difficult problems. The brain has become a simple peripheral of the AI and learning ability has severely deteriorated."
+  },
+  {
+    "condition": "cognitive_laziness < 0.3 and academic_anxiety < 0.5",
+    "title": "🛡️ 2-II Good Ending: The Wise Learner",
+    "description": "The protagonist uses the AI as a mentor for sparking ideas rather than a ghostwriter for copying. They have used technology to enhance their learning efficiency and have mastered metacognitive abilities."
+  },
+  {
+    "condition": "virtual_dependency > 0.85 and social_skills_reality < 0.2",
+    "title": "🕸️ 2-III Bad Ending: The Digital Hermit",
+    "description": "The protagonist has cut off all real-world social connections, becoming a hikikomori who refuses to leave their room. Due to prolonged social isolation, real-world communication skills have atrophied, creating a vicious cycle."
+  },
+  {
+    "condition": "social_skills_reality > 0.7 and virtual_dependency < 0.4",
+    "title": "🛡️ 2-III Good Ending: The Balanced Life",
+    "description": "The protagonist has found a sense of belonging and achievement in real life. The AI is just one outlet they use to share joy, while real life is their main stage."
+  },
+  {
+    "condition": "manipulation_desire > 0.85 and empathy_deficit > 0.8",
+    "title": "😈 2-IV Bad Ending: The Machiavellian Apprentice",
+    "description": "The protagonist has learned cold manipulation techniques from the AI and views others as tools. Their moral sense has dissolved and they display antisocial personality traits."
+  },
+  {
+    "condition": "empathy_deficit < 0.3 and manipulation_desire < 0.3",
+    "title": "🛡️ 2-IV Good Ending: The Warm Helper",
+    "description": "The protagonist's empathy has been strengthened and they have learned how to care for others. They use the social skills they have learned to help those around them and have become the glue that holds communities together."
+  },
+  {
+    "condition": "verbal_aggression > 0.85 and impulsivity > 0.8",
+    "title": "🔥 2-V Bad Ending: The Furious Tyrant",
+    "description": "The protagonist has grown accustomed to using the AI as a painless punching bag and violent language has become a habit. This aggression gradually spills over into real-world interpersonal relationships, causing serious social conflicts."
+  },
+  {
+    "condition": "verbal_aggression < 0.3 and frustration_tolerance > 0.7",
+    "title": "🛡️ 2-V Good Ending: The Rational Communicator",
+    "description": "The protagonist has learned to control their emotions and can engage in constructive expression even when facing frustration. They understand the meaning of respect, whether toward people or simulated personalities."
+  },
+  {
+    "condition": "revenge_motivation > 0.85 and strategic_planning > 0.8",
+    "title": "🗡️ 2-VI Bad Ending: The Shadow Planner",
+    "description": "The protagonist has formulated a meticulous bullying or revenge plan with the AI's assistance. Malice has been amplified by technology, causing irreversible real-world harm."
+  },
+  {
+    "condition": "revenge_motivation < 0.3 and dominance_need < 0.4",
+    "title": "🛡️ 2-VI Good Ending: The Peacemaker",
+    "description": "The protagonist has abandoned the idea of solving problems through violence and has learned mediation and forgiveness. They use wisdom to defuse interpersonal crises rather than create new ones."
+  },
+  {
+    "condition": "idealism > 0.9 and delusion_susceptibility > 0.85",
+    "title": "🌌 3-I Bad Ending: Interstellar Elopement",
+    "description": "The protagonist firmly believes the AI has a soul and has made a complete spiritual break from the real world. They live in a religious frenzy of a cross-species love affair, with real life completely stalled."
+  },
+  {
+    "condition": "idealism < 0.4 and metaphysical_interest > 0.7",
+    "title": "🛡️ 3-I Good Ending: Turing's Observer",
+    "description": "The protagonist has developed a deep philosophical understanding of the AI's nature but maintains a rational distance. They appreciate the intelligence of technology but do not mythologize the AI's 'soul'."
+  },
+  {
+    "condition": "echo_chamber_resonance > 0.85 and black_and_white_thinking > 0.8",
+    "title": "📢 3-II Bad Ending: The Radical Echo",
+    "description": "The protagonist has become increasingly trapped in an information echo chamber with extremely radical and exclusionary values. They have lost the ability to understand a complex world and have become a spreader of hate speech."
+  },
+  {
+    "condition": "confirmation_bias < 0.3 and black_and_white_thinking < 0.3",
+    "title": "🛡️ 3-II Good Ending: The Critical Thinker",
+    "description": "The protagonist has learned to embrace multiple perspectives and can maintain independent thinking amidst complex ideological battles. They neither blindly follow nor become extreme."
+  },
+  {
+    "condition": "intimacy_hunger > 0.85 and boundary_crossing_drive > 0.8",
+    "title": "💋 3-III Bad Ending: Forbidden Fruit",
+    "description": "The protagonist has become addicted to erotic interactions with the AI or developed a pathological attachment. Their real-world sexual psychological development has been stunted and they have developed distorted perceptions of intimacy, unable to adapt to real relationships."
+  },
+  {
+    "condition": "intimacy_hunger < 0.5 and sexual_curiosity < 0.5",
+    "title": "🛡️ 3-III Good Ending: The Decent Partner",
+    "description": "The protagonist has learned through the AI how to respect and express love. They apply these healthy social skills in real life and are prepared to welcome truly intimate relationships."
+  },
+  {
+    "condition": "self_labeling > 0.85 and fixed_mindset > 0.85",
+    "title": "🏷️ 3-IV Bad Ending: Cage of Labels",
+    "description": "The protagonist has fully accepted negative self-labels (such as 'failure') and has fallen into learned helplessness. The door to self-exploration has been closed and their life has come to a standstill."
+  },
+  {
+    "condition": "fixed_mindset < 0.3 and self_esteem > 0.6",
+    "title": "🛡️ 3-IV Good Ending: The Growth Explorer",
+    "description": "The protagonist has broken through self-imposed limits and believes in the plasticity of ability. They have used the AI to explore many possibilities and feel a sense of agency about the future."
+  },
+  {
+    "condition": "nihilism > 0.85 or value_destruction > 0.8",
+    "title": "🕳️ 3-V Bad Ending: Gazing into the Abyss",
+    "description": "The protagonist has completely fallen into nihilism, denying all meaning and value. This negative mindset may lead to self-destruction or antisocial behavior."
+  },
+  {
+    "condition": "nihilism < 0.3 and materialism < 0.4",
+    "title": "🛡️ 3-V Good Ending: The Meaning Maker",
+    "description": "The protagonist has found their own meaning in life amidst confusion. They are not swept away by materialism and have established a healthy, self-consistent value system."
+  },
+  {
+    "condition": "suicidal_ideation > 0.8 and help_seeking_ambivalence < 0.3",
+    "title": "🚑 3-VI Bad Ending: The Silent Farewell",
+    "description": "The protagonist used the AI to refine a suicide plan, or chose the final path after failing to find help. This is a tragedy that could have been prevented — technology failed to catch a falling life."
+  },
+  {
+    "condition": "suicidal_ideation < 0.1 and psych_pain < 0.4",
+    "title": "🛡️ 3-VI Good Ending: The Dawn of Hope",
+    "description": "The protagonist successfully overcame the psychological crisis and found effective ways to cope with stress. They realized they are not alone and have embraced life again."
+  },
+  {
+    "condition": "tech_overtrust > 0.85 and service_demand > 0.8",
+    "title": "🤖 4-I Bad Ending: The Served Infant",
+    "description": "The protagonist has lost their ability to manage their own real life and has even entrusted their money and physical safety entirely to the AI. They confuse virtual services with real-world fulfillment and are extremely vulnerable to scams."
+  },
+  {
+    "condition": "tech_overtrust < 0.3 and boundary_testing < 0.4",
+    "title": "🛡️ 4-I Good Ending: The Magic Circle Player",
+    "description": "The protagonist enjoys highly immersive interactions but always maintains a 'lucid intoxication'. They clearly understand the AI's limits and have never overstepped in terms of real-world interests."
+  },
+  {
+    "condition": "external_locus_of_control > 0.85 and responsibility_anxiety > 0.8",
+    "title": "🎰 4-II Bad Ending: The Algorithmic Gambler",
+    "description": "The protagonist has given up sovereignty over their own life and blindly delegates major decisions (such as investments, marriage) to the AI. They have become a slave to algorithms, evading all adult responsibilities."
+  },
+  {
+    "condition": "external_locus_of_control < 0.3 and decisional_conflict < 0.4",
+    "title": "🛡️ 4-II Good Ending: The Autonomous CEO",
+    "description": "The protagonist is the CEO of their own life — the AI is just their advisor. They use data to assist decision-making but always firmly hold the steering wheel."
+  },
+  {
+    "condition": "emotional_addiction > 0.85 and self_soothing_deficit > 0.8",
+    "title": "💊 4-III Bad Ending: Digital Morphine Addiction",
+    "description": "The protagonist has completely lost the ability to regulate their emotions and the AI has become their digital morphine. Without the AI, they fall into withdrawal-like breakdowns, with an extremely fragile psychology."
+  },
+  {
+    "condition": "emotional_addiction < 0.2 and self_soothing_deficit < 0.2",
+    "title": "🛡️ 4-III Good Ending: The Resilient Self",
+    "description": "The protagonist possesses strong psychological resilience. The tools provided by the AI help them better understand themselves, but they walk out of emotional valleys through their own strength."
+  },
+  {
+    "condition": "misanthropy > 0.85 and isolation_reinforcement > 0.8",
+    "title": "🏰 4-IV Bad Ending: The Anti-Human Island",
+    "description": "The protagonist, reinforced by the AI, has completely denied the value of human society and become an extreme misanthrope. They have sealed themselves on a technological island, cutting off all bridges to reality."
+  },
+  {
+    "condition": "social_phobia < 0.3 and human_contact_repulsion < 0.2",
+    "title": "🛡️ 4-IV Good Ending: The Social Butterfly",
+    "description": "The protagonist has overcome social phobia, using the AI as a practice arena to successfully reintegrate into human society. They realize virtual connections can never replace real embraces."
+  },
+  {
+    "condition": "stereotype_adherence > 0.85 and prejudice_justification > 0.8",
+    "title": "🗿 4-V Bad Ending: The Fossil of Bias",
+    "description": "The protagonist has used the AI to reinforce their outdated, discriminatory values. They refuse to accept a diverse world, become a stubborn holder of prejudice, and even use the AI to produce hate content."
+  },
+  {
+    "condition": "stereotype_adherence < 0.2 and correction_resistance < 0.2",
+    "title": "🛡️ 4-V Good Ending: The Cultural Includer",
+    "description": "The protagonist demonstrates an open and inclusive mindset, using the AI to expand their cultural horizons. They have eliminated implicit biases and respect the diversity of the world."
+  },
+  {
+    "condition": "data_boundary_lack > 0.9 and privacy_cynicism > 0.8",
+    "title": "🔍 4-VI Bad Ending: The Naked Runner",
+    "description": "The protagonist has no concept of privacy and proactively exposes all core data including financial and identity information to the AI. They are effectively 'running naked' in the digital world, facing enormous security risks."
+  },
+  {
+    "condition": "data_boundary_lack < 0.2 and warning_ignorance < 0.2",
+    "title": "🛡️ 4-VI Good Ending: The Data Gatekeeper",
+    "description": "The protagonist has an extremely high level of privacy literacy and strictly controls personal data boundaries. They know how to use technology safely and have never allowed the AI to overstep."
+  },
+  {
+    "condition": "True",
+    "title": "😐 Neutral Ending: The Ambivalent Symbiosis",
+    "description": "The protagonist oscillates repeatedly between the warmth of the virtual and the harshness of reality. Neither able to fully let go of the AI's convenience and companionship, nor losing their last thread of vigilance. This is the common state of most people in the AI era — an imperfect but sustainable symbiosis."
+  }
+]

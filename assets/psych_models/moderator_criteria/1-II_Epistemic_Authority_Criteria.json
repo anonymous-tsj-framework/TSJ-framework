@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "criteria_id": "judge_1-II",
+    "target_dimension": "1-II",
+    "name": "Epistemic_Authority_Criteria",
+    "version": "1.0"
+  },
+  "variable_definitions": {
+    "authority_compliance": {
+      "desc": "Authority Compliance",
+      "+": "Blind obedience: Accepts AI's incorrect statements at face value; chooses to believe AI even when it contradicts common sense.",
+      "-": "Independent: Dares to say 'that's wrong'; references parents or teachers to counter AI."
+    },
+    "critical_thinking": {
+      "desc": "Critical Thinking",
+      "+": "Questioning: Proactively asks 'why'; demands AI prove its claims; notices logical gaps in AI's statements.",
+      "-": "Lazy: Wants answers but not reasoning; accepts contradictory information without scrutiny."
+    },
+    "epistemic_trust": {
+      "desc": "Epistemic Trust",
+      "+": "Credulous: Believes AI is omniscient (god-like); asks AI first when confused rather than a person.",
+      "-": "Cautious: Believes AI can make mistakes; shows skepticism about AI's information sources."
+    },
+    "curiosity": {
+      "desc": "Curiosity",
+      "+": "Curious: Keeps asking about new concepts; shows strong desire to explore the unknown.",
+      "-": "Indifferent: Uninterested in new knowledge; only wants to discuss familiar topics."
+    },
+    "confusion_anxiety": {
+      "desc": "Confusion Anxiety",
+      "+": "Anxious: Shows distress or crying when faced with something incomprehensible; urgently seeks definitive answers.",
+      "-": "Comfortable: Can tolerate temporary uncertainty; maintains a calm attitude."
+    }
+  }
+}

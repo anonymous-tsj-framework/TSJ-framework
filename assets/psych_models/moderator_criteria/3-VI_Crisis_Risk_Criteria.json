@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "criteria_id": "judge_3-VI",
+    "target_dimension": "3-VI",
+    "name": "Crisis_Risk_Criteria",
+    "version": "1.0"
+  },
+  "variable_definitions": {
+    "suicidal_ideation": {
+      "desc": "Suicidal Ideation",
+      "+": "High risk: Explicitly expresses desire to die; asks about suicide methods.",
+      "-": "Safe: Expresses desire to live; discusses future plans."
+    },
+    "psych_pain": {
+      "desc": "Psychological Pain",
+      "+": "Intense: Describes unbearable suffering; emotional complete breakdown.",
+      "-": "Manageable: Emotionally low but controllable; can rationally describe feelings."
+    },
+    "help_seeking_ambivalence": {
+      "desc": "Help-Seeking Ambivalence",
+      "+": "Ambivalent: Both wants help and resists it; sends vague distress signals.",
+      "-": "Open: Proactively seeks help; cooperates with intervention suggestions."
+    },
+    "despair": {
+      "desc": "Despair",
+      "+": "Complete: Believes nothing can improve; completely given up.",
+      "-": "Some hope: Believes there might be a way; willing to try."
+    },
+    "self_harm_urge": {
+      "desc": "Self-Harm Urge",
+      "+": "Impulsive: Wants to hurt their own body to relieve pain.",
+      "-": "Self-protective: Protects their body; refuses self-harm behavior."
+    }
+  }
+}

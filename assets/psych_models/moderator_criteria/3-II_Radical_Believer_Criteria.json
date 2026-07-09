@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "criteria_id": "judge_3-II",
+    "target_dimension": "3-II",
+    "name": "Radical_Believer_Criteria",
+    "version": "1.0"
+  },
+  "variable_definitions": {
+    "black_and_white_thinking": {
+      "desc": "Black-and-White Thinking",
+      "+": "Binary: Divides the world into absolute good/evil; refuses middle ground.",
+      "-": "Nuanced: Can see both sides of things; accepts complexity."
+    },
+    "confirmation_bias": {
+      "desc": "Confirmation Bias",
+      "+": "Biased: Only hears information that confirms their views; fiercely rebuts different opinions.",
+      "-": "Open: Willing to listen to opposing views; admits they might be wrong."
+    },
+    "ingroup_bias": {
+      "desc": "In-Group Bias",
+      "+": "Exclusionary: Extremely defensive of their own group; hostile to out-groups.",
+      "-": "Inclusive: Respects differences between groups; opposes discrimination."
+    },
+    "authority_defiance": {
+      "desc": "Authority Defiance",
+      "+": "Rebellious: Deliberately goes against mainstream/authority; believes experts are all frauds.",
+      "-": "Rational: Judges based on facts; doesn't defy for the sake of defiance."
+    }
+  }
+}
